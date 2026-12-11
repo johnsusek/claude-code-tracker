@@ -1,6 +1,6 @@
 # Claude Code Tracker
 
-An unofficial list of every tool, control request, transcript record, hook event and XML tag in the Claude Code CLI, desktop app and Agent SDK, with the version that added each one. It is not affiliated with Anthropic.
+A list of every tool, control request, transcript record, hook event and XML tag in the Claude Code CLI, desktop app and Agent SDK, with the version that added each one. It is not affiliated with Anthropic.
 
 Browse it at [johnsusek.github.io/claude-code-tracker](https://johnsusek.github.io/claude-code-tracker/).
 

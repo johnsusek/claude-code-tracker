@@ -43,9 +43,7 @@ watch(
   <a class="skip-link" href="#content" @click.prevent="focusContent">{{ strings.site.skip }}</a>
   <header class="masthead">
     <div class="frame masthead-inner">
-      <a href="#tracker" class="brand"
-        >{{ strings.site.name }} <span class="badge">{{ strings.site.unofficial }}</span></a
-      >
+      <a href="#tracker" class="brand">{{ strings.site.name }}</a>
       <nav class="navigation" :aria-label="strings.site.navigation">
         <a href="#tracker" :aria-current="page === 'tracker' ? 'page' : undefined">{{ strings.nav.tracker }}</a>
         <a href="#changes" :aria-current="page === 'changes' ? 'page' : undefined">{{ strings.nav.changes }}</a>
