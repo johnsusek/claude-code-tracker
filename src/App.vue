@@ -90,7 +90,7 @@ watch(
       </div>
       <p v-if="!matches.length" class="panel empty">{{ strings.tracker.noMatches }}</p>
       <template v-if="grouped">
-        <TrackerSection v-for="group in groups" :key="`${groupBy}/${group.title}`" :section="group.title" :items="group.items" />
+        <TrackerSection v-for="group in groups" :key="`${groupBy}/${group.title}`" :section="group.title" :items="group.items" :grouping="groupBy" />
       </template>
       <TrackerSection v-else :items="matches" />
     </template>

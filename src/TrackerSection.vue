@@ -5,7 +5,8 @@ import SortHeading from "./SortHeading.vue";
 import { strings } from "./strings";
 import { useTable } from "./useTable";
 
-let props = defineProps<{ section?: string; items: Item[] }>();
+/** `grouping` names the column every row shares because the page is grouped by it, which the table leaves out. */
+let props = defineProps<{ section?: string; items: Item[]; grouping?: string }>();
 let slug = props.section?.toLowerCase().replace(/[^a-z0-9]+/g, "-") ?? "all";
 let rows = computed(() => props.items);
 let table = useTable(rows, {
@@ -40,8 +41,10 @@ function categoryHelp(category: string) {
         <thead>
           <tr>
             <SortHeading :direction="table.directionFor('name')" @sort="table.sortBy('name')">{{ strings.tracker.columns.item }}</SortHeading>
-            <SortHeading :direction="table.directionFor('category')" @sort="table.sortBy('category')">{{ strings.tracker.columns.category }}</SortHeading>
-            <SortHeading :direction="table.directionFor('added')" @sort="table.sortBy('added')">{{ strings.tracker.columns.added }}</SortHeading>
+            <SortHeading v-if="grouping !== 'category'" :direction="table.directionFor('category')" @sort="table.sortBy('category')">{{
+              strings.tracker.columns.category
+            }}</SortHeading>
+            <SortHeading v-if="grouping !== 'version'" :direction="table.directionFor('added')" @sort="table.sortBy('added')">{{ strings.tracker.columns.added }}</SortHeading>
             <SortHeading :direction="table.directionFor('sources')" @sort="table.sortBy('sources')">{{ strings.tracker.columns.sources }}</SortHeading>
           </tr>
         </thead>
@@ -50,8 +53,8 @@ function categoryHelp(category: string) {
             <th scope="row">
               <code>{{ item.name }}</code>
             </th>
-            <td :title="categoryHelp(item.category)">{{ item.category }}</td>
-            <td>
+            <td v-if="grouping !== 'category'" :title="categoryHelp(item.category)">{{ item.category }}</td>
+            <td v-if="grouping !== 'version'">
               <time :datetime="firstAdded(item).released" :title="formatDate(firstAdded(item).released)">{{ addedLabel(item) }}</time>
             </td>
             <td>{{ sourceText(item) }}</td>
