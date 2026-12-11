@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import { firstAdded, formatDate, type Item } from "./data";
+import { addedLabel, firstAdded, formatDate, type Item } from "./data";
 import SortHeading from "./SortHeading.vue";
-import { format, strings } from "./strings";
+import { strings } from "./strings";
 import { useTable } from "./useTable";
 
 let props = defineProps<{ section?: string; items: Item[] }>();
@@ -17,12 +17,6 @@ let table = useTable(rows, {
 
 function sourceText(item: Item) {
   return item.sources.map((product) => strings.products[product]).join(", ");
-}
-
-function addedText(item: Item) {
-  let first = firstAdded(item);
-  let version = `${strings.products[first.product]} ${first.version}`;
-  return first.exact ? version : format(strings.tracker.addedBefore, { version });
 }
 
 function categoryHelp(category: string) {
@@ -58,7 +52,7 @@ function categoryHelp(category: string) {
             </th>
             <td :title="categoryHelp(item.category)">{{ item.category }}</td>
             <td>
-              <time :datetime="firstAdded(item).released" :title="formatDate(firstAdded(item).released)">{{ addedText(item) }}</time>
+              <time :datetime="firstAdded(item).released" :title="formatDate(firstAdded(item).released)">{{ addedLabel(item) }}</time>
             </td>
             <td>{{ sourceText(item) }}</td>
           </tr>

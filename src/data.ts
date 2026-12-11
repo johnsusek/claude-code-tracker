@@ -1,3 +1,5 @@
+import { format, strings } from "./strings";
+
 export type Product = "cli" | "desktop" | "sdk";
 
 export interface Added {
@@ -63,4 +65,10 @@ export function firstAdded(item: Item) {
 
 export function formatDate(value: string) {
   return new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" }).format(new Date(value));
+}
+
+export function addedLabel(item: Item) {
+  let first = firstAdded(item);
+  let version = `${strings.products[first.product]} ${first.version}`;
+  return first.exact ? version : format(strings.tracker.addedBefore, { version });
 }

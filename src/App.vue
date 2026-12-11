@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from "vue";
 import ChangesView from "./ChangesView.vue";
-import { currentItems, latest, products, repository, sections } from "./data";
+import { addedLabel, currentItems, firstAdded, latest, products, repository, sections, type Item } from "./data";
 import FilterTabs from "./FilterTabs.vue";
 import { format, strings } from "./strings";
 import TrackerSection from "./TrackerSection.vue";
@@ -12,6 +12,26 @@ let page = computed(() => (route.value[0] === "changes" ? "changes" : "tracker")
 let query = ref("");
 let product = ref("");
 let grouped = ref(true);
+let groupBy = ref<"feature" | "category" | "version">("feature");
+let groupings = { feature: (item: Item) => item.section, category: (item: Item) => item.category, version: addedLabel };
+let groups = computed(() => {
+  let found = new Map<string, Item[]>();
+
+  for (let item of matches.value) {
+    let key = groupings[groupBy.value](item);
+    found.set(key, [...(found.get(key) ?? []), item]);
+  }
+
+  if (groupBy.value === "feature") return sections.filter((section) => found.has(section)).map((section) => ({ title: section, items: found.get(section)! }));
+
+  let entries = [...found].map(([title, items]) => ({ title, items }));
+
+  if (groupBy.value === "category") return entries.sort((left, right) => left.title.localeCompare(right.title));
+
+  return entries.sort(
+    (left, right) => firstAdded(right.items[0]).released.localeCompare(firstAdded(left.items[0]).released) || right.title.localeCompare(left.title, undefined, { numeric: true }),
+  );
+});
 let searched = computed(() => currentItems.filter((item) => item.name.toLowerCase().includes(query.value.trim().toLowerCase())));
 let matches = computed(() => searched.value.filter((item) => !product.value || item.sources.includes(product.value as never)));
 let tabs = computed(() => [
@@ -60,11 +80,17 @@ watch(
       <div class="filters">
         <label class="search-field">{{ strings.tracker.search }}<input v-model="query" type="search" /></label>
         <label class="toggle"><input v-model="grouped" type="checkbox" />{{ strings.tracker.grouped }}</label>
+        <label class="group-by">
+          <span>{{ strings.tracker.groupBy }}</span>
+          <select v-model="groupBy" :disabled="!grouped">
+            <option v-for="(label, value) in strings.tracker.groupings" :key="value" :value="value">{{ label }}</option>
+          </select>
+        </label>
         <FilterTabs v-model="product" :label="strings.tracker.product" :tabs="tabs" />
       </div>
       <p v-if="!matches.length" class="panel empty">{{ strings.tracker.noMatches }}</p>
       <template v-if="grouped">
-        <TrackerSection v-for="section in sections" :key="section" :section="section" :items="matches.filter((item) => item.section === section)" />
+        <TrackerSection v-for="group in groups" :key="`${groupBy}/${group.title}`" :section="group.title" :items="group.items" />
       </template>
       <TrackerSection v-else :items="matches" />
     </template>

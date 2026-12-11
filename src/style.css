@@ -204,6 +204,9 @@ time,
   margin: 0;
   accent-color: var(--accent);
 }
+.group-by select {
+  width: auto;
+}
 .search-field {
   flex: 1 1 220px;
 }

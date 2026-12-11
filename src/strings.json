@@ -27,6 +27,12 @@
     "noMatches": "No matches.",
     "addedBefore": "{version} or earlier",
     "grouped": "Grouped",
+    "groupBy": "Group by",
+    "groupings": {
+      "feature": "Feature",
+      "category": "Category",
+      "version": "Version added"
+    },
     "columns": {
       "item": "Item",
       "category": "Category",
