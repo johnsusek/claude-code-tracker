@@ -26,6 +26,7 @@
     "all": "All",
     "noMatches": "No matches.",
     "addedBefore": "{version} or earlier",
+    "grouped": "Grouped",
     "columns": {
       "item": "Item",
       "category": "Category",

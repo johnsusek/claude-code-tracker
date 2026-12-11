@@ -191,6 +191,19 @@ time,
   font-size: 12px;
   font-weight: 650;
 }
+.filters .toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+.toggle input {
+  margin: 0;
+  accent-color: var(--accent);
+}
 .search-field {
   flex: 1 1 220px;
 }
@@ -382,4 +395,7 @@ th[aria-sort] .sort-heading {
   margin: 27px 16px;
   color: #b42318;
   font-weight: 600;
+}
+#content:focus {
+  outline: none;
 }

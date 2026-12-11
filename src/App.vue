@@ -11,6 +11,7 @@ let route = computed(() => hash.value.split("/"));
 let page = computed(() => (route.value[0] === "changes" ? "changes" : "tracker"));
 let query = ref("");
 let product = ref("");
+let grouped = ref(true);
 let searched = computed(() => currentItems.filter((item) => item.name.toLowerCase().includes(query.value.trim().toLowerCase())));
 let matches = computed(() => searched.value.filter((item) => !product.value || item.sources.includes(product.value as never)));
 let tabs = computed(() => [
@@ -58,10 +59,14 @@ watch(
       <h1 class="visually-hidden">{{ strings.tracker.title }}</h1>
       <div class="filters">
         <label class="search-field">{{ strings.tracker.search }}<input v-model="query" type="search" /></label>
+        <label class="toggle"><input v-model="grouped" type="checkbox" />{{ strings.tracker.grouped }}</label>
         <FilterTabs v-model="product" :label="strings.tracker.product" :tabs="tabs" />
       </div>
       <p v-if="!matches.length" class="panel empty">{{ strings.tracker.noMatches }}</p>
-      <TrackerSection v-for="section in sections" :key="section" :section="section" :items="matches.filter((item) => item.section === section)" />
+      <template v-if="grouped">
+        <TrackerSection v-for="section in sections" :key="section" :section="section" :items="matches.filter((item) => item.section === section)" />
+      </template>
+      <TrackerSection v-else :items="matches" />
     </template>
 
     <footer class="site-footer">

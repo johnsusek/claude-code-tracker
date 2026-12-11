@@ -5,8 +5,8 @@ import SortHeading from "./SortHeading.vue";
 import { format, strings } from "./strings";
 import { useTable } from "./useTable";
 
-let props = defineProps<{ section: string; items: Item[] }>();
-let slug = props.section.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+let props = defineProps<{ section?: string; items: Item[] }>();
+let slug = props.section?.toLowerCase().replace(/[^a-z0-9]+/g, "-") ?? "all";
 let rows = computed(() => props.items);
 let table = useTable(rows, {
   name: (item) => item.name,
@@ -33,8 +33,14 @@ function categoryHelp(category: string) {
 </script>
 
 <template>
-  <section v-if="items.length" class="view" :id="`tracker/${slug}`" :aria-labelledby="`${slug}-heading`">
-    <h2 :id="`${slug}-heading`" class="section-title">{{ section }}</h2>
+  <section
+    v-if="items.length"
+    class="view"
+    :id="`tracker/${slug}`"
+    :aria-labelledby="section ? `${slug}-heading` : undefined"
+    :aria-label="section ? undefined : strings.tracker.title"
+  >
+    <h2 v-if="section" :id="`${slug}-heading`" class="section-title">{{ section }}</h2>
     <div class="panel table-scroll">
       <table class="inventory-table">
         <thead>
