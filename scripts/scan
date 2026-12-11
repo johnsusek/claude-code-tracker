@@ -1,0 +1,65 @@
+#!/usr/bin/env -S python3 -I -B
+"""Scans the latest desktop app, CLI and Agent SDK releases and records each one newer than its timeline.
+
+With --local, also adds to the registry the item names that transcripts under ~/.claude/projects carry; nothing else
+from them, such as counts or the transcripts' own text, is written anywhere.
+"""
+
+import argparse
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from scanner import bundles, collect, extract, fetch, local, registry, timeline  # noqa: E402
+
+
+def main():
+  parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+  parser.add_argument("--local", action="store_true", help="add names local transcripts carry to the registry")
+  arguments = parser.parse_args()
+  known = registry.read()
+  paths = {product: ROOT / f"data/history/{product}.json" for product in timeline.PRODUCTS}
+  histories = {product: timeline.read(path) for product, path in paths.items()}
+  desktop_version, desktop_url = fetch.desktop_release()
+  cli_version = fetch.cli_release()
+  sdk_version, sdk_released, sdk_entry = fetch.releases("sdk")[-1]
+  versions = {"desktop": desktop_version, "cli": cli_version, "sdk": sdk_version}
+  fresh = [product for product, version in versions.items() if not histories[product]["versions"] or timeline.key(version) > timeline.key(timeline.latest(histories[product]))]
+
+  if not fresh and not arguments.local:
+    print(f"Desktop {desktop_version}, CLI {cli_version} and SDK {sdk_version} already recorded")
+    return
+
+  today = date.today().isoformat()
+  found = {}
+  desktop_found, servers = collect.desktop_items(bundles.desktop_text(fetch.desktop(desktop_version, desktop_url), fetch.ASARS), known)
+
+  if "desktop" in fresh:
+    found["desktop"] = (desktop_found, today)
+
+  if arguments.local:
+    registry.add(known, collect.local_items(local.survey(), known, servers))
+
+  if "cli" in fresh:
+    released = dict((version, day) for version, day, _ in fetch.releases("cli")).get(cli_version, today)
+    found["cli"] = (collect.cli_items(bundles.cli_text(fetch.cli(cli_version)), known), released)
+
+  if "sdk" in fresh:
+    sdk_found, directions = extract.sdk_items(fetch.sdk(sdk_version, sdk_entry))
+    registry.add(known, (), directions)
+    found["sdk"] = (set(sdk_found), sdk_released)
+
+  for product, (items, released) in found.items():
+    registry.add(known, items)
+    timeline.record(histories[product], versions[product], released, items)
+    timeline.write(paths[product], histories[product])
+    print(f"{product} {versions[product]}: {len(items)} items")
+
+  registry.write(known)
+
+
+if __name__ == "__main__":
+  main()

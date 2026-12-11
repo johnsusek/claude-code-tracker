@@ -1,0 +1,6493 @@
+{
+ "complete": true,
+ "versions": [
+  {
+   "version": "0.2.9",
+   "released": "2025-02-24"
+  },
+  {
+   "version": "0.2.14",
+   "released": "2025-02-25"
+  },
+  {
+   "version": "0.2.18",
+   "released": "2025-02-26"
+  },
+  {
+   "version": "0.2.19",
+   "released": "2025-02-27"
+  },
+  {
+   "version": "0.2.25",
+   "released": "2025-02-27"
+  },
+  {
+   "version": "0.2.27",
+   "released": "2025-02-28"
+  },
+  {
+   "version": "0.2.29",
+   "released": "2025-02-28"
+  },
+  {
+   "version": "0.2.30",
+   "released": "2025-03-04"
+  },
+  {
+   "version": "0.2.31",
+   "released": "2025-03-05"
+  },
+  {
+   "version": "0.2.32",
+   "released": "2025-03-05"
+  },
+  {
+   "version": "0.2.33",
+   "released": "2025-03-07"
+  },
+  {
+   "version": "0.2.34",
+   "released": "2025-03-08"
+  },
+  {
+   "version": "0.2.35",
+   "released": "2025-03-08"
+  },
+  {
+   "version": "0.2.36",
+   "released": "2025-03-10"
+  },
+  {
+   "version": "0.2.37",
+   "released": "2025-03-11"
+  },
+  {
+   "version": "0.2.38",
+   "released": "2025-03-12"
+  },
+  {
+   "version": "0.2.39",
+   "released": "2025-03-13"
+  },
+  {
+   "version": "0.2.40",
+   "released": "2025-03-13"
+  },
+  {
+   "version": "0.2.41",
+   "released": "2025-03-14"
+  },
+  {
+   "version": "0.2.42",
+   "released": "2025-03-14"
+  },
+  {
+   "version": "0.2.43",
+   "released": "2025-03-14"
+  },
+  {
+   "version": "0.2.44",
+   "released": "2025-03-15"
+  },
+  {
+   "version": "0.2.45",
+   "released": "2025-03-15"
+  },
+  {
+   "version": "0.2.46",
+   "released": "2025-03-17"
+  },
+  {
+   "version": "0.2.47",
+   "released": "2025-03-18"
+  },
+  {
+   "version": "0.2.48",
+   "released": "2025-03-18"
+  },
+  {
+   "version": "0.2.49",
+   "released": "2025-03-18"
+  },
+  {
+   "version": "0.2.50",
+   "released": "2025-03-19"
+  },
+  {
+   "version": "0.2.51",
+   "released": "2025-03-20"
+  },
+  {
+   "version": "0.2.52",
+   "released": "2025-03-20"
+  },
+  {
+   "version": "0.2.53",
+   "released": "2025-03-21"
+  },
+  {
+   "version": "0.2.54",
+   "released": "2025-03-25"
+  },
+  {
+   "version": "0.2.55",
+   "released": "2025-03-26"
+  },
+  {
+   "version": "0.2.56",
+   "released": "2025-03-27"
+  },
+  {
+   "version": "0.2.57",
+   "released": "2025-03-31"
+  },
+  {
+   "version": "0.2.59",
+   "released": "2025-04-02"
+  },
+  {
+   "version": "0.2.60",
+   "released": "2025-04-02"
+  },
+  {
+   "version": "0.2.61",
+   "released": "2025-04-03"
+  },
+  {
+   "version": "0.2.62",
+   "released": "2025-04-04"
+  },
+  {
+   "version": "0.2.64",
+   "released": "2025-04-04"
+  },
+  {
+   "version": "0.2.65",
+   "released": "2025-04-07"
+  },
+  {
+   "version": "0.2.66",
+   "released": "2025-04-09"
+  },
+  {
+   "version": "0.2.67",
+   "released": "2025-04-09"
+  },
+  {
+   "version": "0.2.68",
+   "released": "2025-04-10"
+  },
+  {
+   "version": "0.2.69",
+   "released": "2025-04-11"
+  },
+  {
+   "version": "0.2.70",
+   "released": "2025-04-15"
+  },
+  {
+   "version": "0.2.72",
+   "released": "2025-04-17"
+  },
+  {
+   "version": "0.2.73",
+   "released": "2025-04-18"
+  },
+  {
+   "version": "0.2.74",
+   "released": "2025-04-18"
+  },
+  {
+   "version": "0.2.76",
+   "released": "2025-04-21"
+  },
+  {
+   "version": "0.2.77",
+   "released": "2025-04-22"
+  },
+  {
+   "version": "0.2.78",
+   "released": "2025-04-22"
+  },
+  {
+   "version": "0.2.79",
+   "released": "2025-04-23"
+  },
+  {
+   "version": "0.2.80",
+   "released": "2025-04-24"
+  },
+  {
+   "version": "0.2.81",
+   "released": "2025-04-24"
+  },
+  {
+   "version": "0.2.83",
+   "released": "2025-04-25"
+  },
+  {
+   "version": "0.2.84",
+   "released": "2025-04-25"
+  },
+  {
+   "version": "0.2.85",
+   "released": "2025-04-25"
+  },
+  {
+   "version": "0.2.86",
+   "released": "2025-04-26"
+  },
+  {
+   "version": "0.2.89",
+   "released": "2025-04-28"
+  },
+  {
+   "version": "0.2.90",
+   "released": "2025-04-29"
+  },
+  {
+   "version": "0.2.91",
+   "released": "2025-04-29"
+  },
+  {
+   "version": "0.2.92",
+   "released": "2025-04-29"
+  },
+  {
+   "version": "0.2.93",
+   "released": "2025-04-30"
+  },
+  {
+   "version": "0.2.94",
+   "released": "2025-04-30"
+  },
+  {
+   "version": "0.2.96",
+   "released": "2025-05-01"
+  },
+  {
+   "version": "0.2.97",
+   "released": "2025-05-01"
+  },
+  {
+   "version": "0.2.98",
+   "released": "2025-05-01"
+  },
+  {
+   "version": "0.2.99",
+   "released": "2025-05-02"
+  },
+  {
+   "version": "0.2.100",
+   "released": "2025-05-02"
+  },
+  {
+   "version": "0.2.101",
+   "released": "2025-05-05"
+  },
+  {
+   "version": "0.2.102",
+   "released": "2025-05-05"
+  },
+  {
+   "version": "0.2.103",
+   "released": "2025-05-06"
+  },
+  {
+   "version": "0.2.104",
+   "released": "2025-05-07"
+  },
+  {
+   "version": "0.2.105",
+   "released": "2025-05-08"
+  },
+  {
+   "version": "0.2.106",
+   "released": "2025-05-09"
+  },
+  {
+   "version": "0.2.107",
+   "released": "2025-05-09"
+  },
+  {
+   "version": "0.2.108",
+   "released": "2025-05-13"
+  },
+  {
+   "version": "0.2.109",
+   "released": "2025-05-13"
+  },
+  {
+   "version": "0.2.113",
+   "released": "2025-05-13"
+  },
+  {
+   "version": "0.2.114",
+   "released": "2025-05-14"
+  },
+  {
+   "version": "0.2.115",
+   "released": "2025-05-15"
+  },
+  {
+   "version": "0.2.116",
+   "released": "2025-05-17"
+  },
+  {
+   "version": "0.2.117",
+   "released": "2025-05-17"
+  },
+  {
+   "version": "0.2.118",
+   "released": "2025-05-18"
+  },
+  {
+   "version": "0.2.119",
+   "released": "2025-05-19"
+  },
+  {
+   "version": "0.2.120",
+   "released": "2025-05-19"
+  },
+  {
+   "version": "0.2.122",
+   "released": "2025-05-19"
+  },
+  {
+   "version": "0.2.123",
+   "released": "2025-05-20"
+  },
+  {
+   "version": "0.2.124",
+   "released": "2025-05-20"
+  },
+  {
+   "version": "0.2.125",
+   "released": "2025-05-21"
+  },
+  {
+   "version": "0.2.126",
+   "released": "2025-05-22"
+  },
+  {
+   "version": "1.0.0",
+   "released": "2025-05-22"
+  },
+  {
+   "version": "1.0.1",
+   "released": "2025-05-22"
+  },
+  {
+   "version": "1.0.2",
+   "released": "2025-05-22"
+  },
+  {
+   "version": "1.0.3",
+   "released": "2025-05-23"
+  },
+  {
+   "version": "1.0.4",
+   "released": "2025-05-28"
+  },
+  {
+   "version": "1.0.5",
+   "released": "2025-05-28"
+  },
+  {
+   "version": "1.0.6",
+   "released": "2025-05-29"
+  },
+  {
+   "version": "1.0.7",
+   "released": "2025-05-30"
+  },
+  {
+   "version": "1.0.8",
+   "released": "2025-06-02"
+  },
+  {
+   "version": "1.0.9",
+   "released": "2025-06-02"
+  },
+  {
+   "version": "1.0.10",
+   "released": "2025-06-03"
+  },
+  {
+   "version": "1.0.11",
+   "released": "2025-06-04"
+  },
+  {
+   "version": "1.0.14",
+   "released": "2025-06-05"
+  },
+  {
+   "version": "1.0.15",
+   "released": "2025-06-05"
+  },
+  {
+   "version": "1.0.16",
+   "released": "2025-06-06"
+  },
+  {
+   "version": "1.0.17",
+   "released": "2025-06-06"
+  },
+  {
+   "version": "1.0.18",
+   "released": "2025-06-09"
+  },
+  {
+   "version": "1.0.19",
+   "released": "2025-06-10"
+  },
+  {
+   "version": "1.0.20",
+   "released": "2025-06-11"
+  },
+  {
+   "version": "1.0.21",
+   "released": "2025-06-11"
+  },
+  {
+   "version": "1.0.22",
+   "released": "2025-06-12"
+  },
+  {
+   "version": "1.0.23",
+   "released": "2025-06-13"
+  },
+  {
+   "version": "1.0.24",
+   "released": "2025-06-14"
+  },
+  {
+   "version": "1.0.25",
+   "released": "2025-06-16"
+  },
+  {
+   "version": "1.0.26",
+   "released": "2025-06-17"
+  },
+  {
+   "version": "1.0.27",
+   "released": "2025-06-17"
+  },
+  {
+   "version": "1.0.28",
+   "released": "2025-06-18"
+  },
+  {
+   "version": "1.0.29",
+   "released": "2025-06-18"
+  },
+  {
+   "version": "1.0.30",
+   "released": "2025-06-19"
+  },
+  {
+   "version": "1.0.31",
+   "released": "2025-06-20"
+  },
+  {
+   "version": "1.0.32",
+   "released": "2025-06-23"
+  },
+  {
+   "version": "1.0.33",
+   "released": "2025-06-23"
+  },
+  {
+   "version": "1.0.34",
+   "released": "2025-06-24"
+  },
+  {
+   "version": "1.0.35",
+   "released": "2025-06-25"
+  },
+  {
+   "version": "1.0.36",
+   "released": "2025-06-27"
+  },
+  {
+   "version": "1.0.37",
+   "released": "2025-06-27"
+  },
+  {
+   "version": "1.0.38",
+   "released": "2025-06-30"
+  },
+  {
+   "version": "1.0.39",
+   "released": "2025-07-01"
+  },
+  {
+   "version": "1.0.40",
+   "released": "2025-07-01"
+  },
+  {
+   "version": "1.0.41",
+   "released": "2025-07-02"
+  },
+  {
+   "version": "1.0.42",
+   "released": "2025-07-03"
+  },
+  {
+   "version": "1.0.43",
+   "released": "2025-07-03"
+  },
+  {
+   "version": "1.0.44",
+   "released": "2025-07-07"
+  },
+  {
+   "version": "1.0.45",
+   "released": "2025-07-08"
+  },
+  {
+   "version": "1.0.46",
+   "released": "2025-07-09"
+  },
+  {
+   "version": "1.0.47",
+   "released": "2025-07-09"
+  },
+  {
+   "version": "1.0.48",
+   "released": "2025-07-10"
+  },
+  {
+   "version": "1.0.49",
+   "released": "2025-07-11"
+  },
+  {
+   "version": "1.0.50",
+   "released": "2025-07-11"
+  },
+  {
+   "version": "1.0.51",
+   "released": "2025-07-11"
+  },
+  {
+   "version": "1.0.52",
+   "released": "2025-07-15"
+  },
+  {
+   "version": "1.0.53",
+   "released": "2025-07-15"
+  },
+  {
+   "version": "1.0.54",
+   "released": "2025-07-16"
+  },
+  {
+   "version": "1.0.55",
+   "released": "2025-07-17"
+  },
+  {
+   "version": "1.0.56",
+   "released": "2025-07-18"
+  },
+  {
+   "version": "1.0.57",
+   "released": "2025-07-21"
+  },
+  {
+   "version": "1.0.58",
+   "released": "2025-07-22"
+  },
+  {
+   "version": "1.0.59",
+   "released": "2025-07-23"
+  },
+  {
+   "version": "1.0.60",
+   "released": "2025-07-24"
+  },
+  {
+   "version": "1.0.61",
+   "released": "2025-07-25"
+  },
+  {
+   "version": "1.0.62",
+   "released": "2025-07-28"
+  },
+  {
+   "version": "1.0.63",
+   "released": "2025-07-29"
+  },
+  {
+   "version": "1.0.64",
+   "released": "2025-07-30"
+  },
+  {
+   "version": "1.0.65",
+   "released": "2025-07-31"
+  },
+  {
+   "version": "1.0.66",
+   "released": "2025-08-01"
+  },
+  {
+   "version": "1.0.67",
+   "released": "2025-08-01"
+  },
+  {
+   "version": "1.0.68",
+   "released": "2025-08-04"
+  },
+  {
+   "version": "1.0.69",
+   "released": "2025-08-05"
+  },
+  {
+   "version": "1.0.70",
+   "released": "2025-08-06"
+  },
+  {
+   "version": "1.0.71",
+   "released": "2025-08-07"
+  },
+  {
+   "version": "1.0.72",
+   "released": "2025-08-08"
+  },
+  {
+   "version": "1.0.73",
+   "released": "2025-08-11"
+  },
+  {
+   "version": "1.0.74",
+   "released": "2025-08-12"
+  },
+  {
+   "version": "1.0.76",
+   "released": "2025-08-12"
+  },
+  {
+   "version": "1.0.77",
+   "released": "2025-08-12"
+  },
+  {
+   "version": "1.0.78",
+   "released": "2025-08-13"
+  },
+  {
+   "version": "1.0.79",
+   "released": "2025-08-13"
+  },
+  {
+   "version": "1.0.80",
+   "released": "2025-08-13"
+  },
+  {
+   "version": "1.0.81",
+   "released": "2025-08-14"
+  },
+  {
+   "version": "1.0.82",
+   "released": "2025-08-15"
+  },
+  {
+   "version": "1.0.83",
+   "released": "2025-08-15"
+  },
+  {
+   "version": "1.0.84",
+   "released": "2025-08-18"
+  },
+  {
+   "version": "1.0.85",
+   "released": "2025-08-19"
+  },
+  {
+   "version": "1.0.86",
+   "released": "2025-08-20"
+  },
+  {
+   "version": "1.0.87",
+   "released": "2025-08-21"
+  },
+  {
+   "version": "1.0.88",
+   "released": "2025-08-22"
+  },
+  {
+   "version": "1.0.89",
+   "released": "2025-08-22"
+  },
+  {
+   "version": "1.0.90",
+   "released": "2025-08-24"
+  },
+  {
+   "version": "1.0.91",
+   "released": "2025-08-25"
+  },
+  {
+   "version": "1.0.92",
+   "released": "2025-08-25"
+  },
+  {
+   "version": "1.0.93",
+   "released": "2025-08-26"
+  },
+  {
+   "version": "1.0.94",
+   "released": "2025-08-27"
+  },
+  {
+   "version": "1.0.95",
+   "released": "2025-08-28"
+  },
+  {
+   "version": "1.0.96",
+   "released": "2025-08-28"
+  },
+  {
+   "version": "1.0.98",
+   "released": "2025-08-29"
+  },
+  {
+   "version": "1.0.100",
+   "released": "2025-09-01"
+  },
+  {
+   "version": "1.0.102",
+   "released": "2025-09-02"
+  },
+  {
+   "version": "1.0.103",
+   "released": "2025-09-03"
+  },
+  {
+   "version": "1.0.105",
+   "released": "2025-09-04"
+  },
+  {
+   "version": "1.0.106",
+   "released": "2025-09-04"
+  },
+  {
+   "version": "1.0.107",
+   "released": "2025-09-05"
+  },
+  {
+   "version": "1.0.108",
+   "released": "2025-09-05"
+  },
+  {
+   "version": "1.0.109",
+   "released": "2025-09-08"
+  },
+  {
+   "version": "1.0.110",
+   "released": "2025-09-09"
+  },
+  {
+   "version": "1.0.111",
+   "released": "2025-09-10"
+  },
+  {
+   "version": "1.0.112",
+   "released": "2025-09-12"
+  },
+  {
+   "version": "1.0.113",
+   "released": "2025-09-13"
+  },
+  {
+   "version": "1.0.114",
+   "released": "2025-09-15"
+  },
+  {
+   "version": "1.0.115",
+   "released": "2025-09-16"
+  },
+  {
+   "version": "1.0.116",
+   "released": "2025-09-16"
+  },
+  {
+   "version": "1.0.117",
+   "released": "2025-09-16"
+  },
+  {
+   "version": "1.0.118",
+   "released": "2025-09-17"
+  },
+  {
+   "version": "1.0.119",
+   "released": "2025-09-18"
+  },
+  {
+   "version": "1.0.120",
+   "released": "2025-09-19"
+  },
+  {
+   "version": "1.0.122",
+   "released": "2025-09-23"
+  },
+  {
+   "version": "1.0.123",
+   "released": "2025-09-23"
+  },
+  {
+   "version": "1.0.124",
+   "released": "2025-09-25"
+  },
+  {
+   "version": "1.0.125",
+   "released": "2025-09-25"
+  },
+  {
+   "version": "1.0.126",
+   "released": "2025-09-26"
+  },
+  {
+   "version": "1.0.127",
+   "released": "2025-09-26"
+  },
+  {
+   "version": "1.0.128",
+   "released": "2025-09-27"
+  },
+  {
+   "version": "2.0.0",
+   "released": "2025-09-29"
+  },
+  {
+   "version": "2.0.1",
+   "released": "2025-09-30"
+  },
+  {
+   "version": "2.0.2",
+   "released": "2025-09-30"
+  },
+  {
+   "version": "2.0.3",
+   "released": "2025-10-02"
+  },
+  {
+   "version": "2.0.5",
+   "released": "2025-10-02"
+  },
+  {
+   "version": "2.0.8",
+   "released": "2025-10-04"
+  },
+  {
+   "version": "2.0.9",
+   "released": "2025-10-06"
+  },
+  {
+   "version": "2.0.10",
+   "released": "2025-10-07"
+  },
+  {
+   "version": "2.0.11",
+   "released": "2025-10-08"
+  },
+  {
+   "version": "2.0.12",
+   "released": "2025-10-09"
+  },
+  {
+   "version": "2.0.13",
+   "released": "2025-10-09"
+  },
+  {
+   "version": "2.0.14",
+   "released": "2025-10-10"
+  },
+  {
+   "version": "2.0.15",
+   "released": "2025-10-14"
+  },
+  {
+   "version": "2.0.17",
+   "released": "2025-10-15"
+  },
+  {
+   "version": "2.0.18",
+   "released": "2025-10-15"
+  },
+  {
+   "version": "2.0.19",
+   "released": "2025-10-15"
+  },
+  {
+   "version": "2.0.20",
+   "released": "2025-10-16"
+  },
+  {
+   "version": "2.0.21",
+   "released": "2025-10-16"
+  },
+  {
+   "version": "2.0.22",
+   "released": "2025-10-17"
+  },
+  {
+   "version": "2.0.23",
+   "released": "2025-10-20"
+  },
+  {
+   "version": "2.0.24",
+   "released": "2025-10-20"
+  },
+  {
+   "version": "2.0.25",
+   "released": "2025-10-21"
+  },
+  {
+   "version": "2.0.26",
+   "released": "2025-10-23"
+  },
+  {
+   "version": "2.0.27",
+   "released": "2025-10-24"
+  },
+  {
+   "version": "2.0.28",
+   "released": "2025-10-27"
+  },
+  {
+   "version": "2.0.29",
+   "released": "2025-10-29"
+  },
+  {
+   "version": "2.0.30",
+   "released": "2025-10-30"
+  },
+  {
+   "version": "2.0.31",
+   "released": "2025-10-31"
+  },
+  {
+   "version": "2.0.32",
+   "released": "2025-11-03"
+  },
+  {
+   "version": "2.0.33",
+   "released": "2025-11-04"
+  },
+  {
+   "version": "2.0.34",
+   "released": "2025-11-05"
+  },
+  {
+   "version": "2.0.35",
+   "released": "2025-11-06"
+  },
+  {
+   "version": "2.0.36",
+   "released": "2025-11-07"
+  },
+  {
+   "version": "2.0.37",
+   "released": "2025-11-10"
+  },
+  {
+   "version": "2.0.41",
+   "released": "2025-11-14"
+  },
+  {
+   "version": "2.0.42",
+   "released": "2025-11-14"
+  },
+  {
+   "version": "2.0.43",
+   "released": "2025-11-17"
+  },
+  {
+   "version": "2.0.44",
+   "released": "2025-11-18"
+  },
+  {
+   "version": "2.0.45",
+   "released": "2025-11-18"
+  },
+  {
+   "version": "2.0.46",
+   "released": "2025-11-19"
+  },
+  {
+   "version": "2.0.47",
+   "released": "2025-11-19"
+  },
+  {
+   "version": "2.0.49",
+   "released": "2025-11-21"
+  },
+  {
+   "version": "2.0.50",
+   "released": "2025-11-21"
+  },
+  {
+   "version": "2.0.51",
+   "released": "2025-11-24"
+  },
+  {
+   "version": "2.0.52",
+   "released": "2025-11-24"
+  },
+  {
+   "version": "2.0.53",
+   "released": "2025-11-25"
+  },
+  {
+   "version": "2.0.54",
+   "released": "2025-11-25"
+  },
+  {
+   "version": "2.0.55",
+   "released": "2025-11-26"
+  },
+  {
+   "version": "2.0.56",
+   "released": "2025-12-01"
+  },
+  {
+   "version": "2.0.57",
+   "released": "2025-12-03"
+  },
+  {
+   "version": "2.0.58",
+   "released": "2025-12-03"
+  },
+  {
+   "version": "2.0.59",
+   "released": "2025-12-04"
+  },
+  {
+   "version": "2.0.60",
+   "released": "2025-12-05"
+  },
+  {
+   "version": "2.0.61",
+   "released": "2025-12-07"
+  },
+  {
+   "version": "2.0.62",
+   "released": "2025-12-09"
+  },
+  {
+   "version": "2.0.63",
+   "released": "2025-12-09"
+  },
+  {
+   "version": "2.0.64",
+   "released": "2025-12-10"
+  },
+  {
+   "version": "2.0.65",
+   "released": "2025-12-11"
+  },
+  {
+   "version": "2.0.66",
+   "released": "2025-12-11"
+  },
+  {
+   "version": "2.0.67",
+   "released": "2025-12-11"
+  },
+  {
+   "version": "2.0.68",
+   "released": "2025-12-12"
+  },
+  {
+   "version": "2.0.69",
+   "released": "2025-12-13"
+  },
+  {
+   "version": "2.0.70",
+   "released": "2025-12-15"
+  },
+  {
+   "version": "2.0.71",
+   "released": "2025-12-16"
+  },
+  {
+   "version": "2.0.72",
+   "released": "2025-12-17"
+  },
+  {
+   "version": "2.0.73",
+   "released": "2025-12-18"
+  },
+  {
+   "version": "2.0.74",
+   "released": "2025-12-19"
+  },
+  {
+   "version": "2.0.75",
+   "released": "2025-12-20"
+  },
+  {
+   "version": "2.0.76",
+   "released": "2025-12-22"
+  },
+  {
+   "version": "2.0.77",
+   "released": "2026-01-06"
+  },
+  {
+   "version": "2.1.0",
+   "released": "2026-01-07"
+  },
+  {
+   "version": "2.1.1",
+   "released": "2026-01-07"
+  },
+  {
+   "version": "2.1.2",
+   "released": "2026-01-08"
+  },
+  {
+   "version": "2.1.3",
+   "released": "2026-01-09"
+  },
+  {
+   "version": "2.1.4",
+   "released": "2026-01-10"
+  },
+  {
+   "version": "2.1.5",
+   "released": "2026-01-11"
+  },
+  {
+   "version": "2.1.6",
+   "released": "2026-01-13"
+  },
+  {
+   "version": "2.1.7",
+   "released": "2026-01-13"
+  },
+  {
+   "version": "2.1.8",
+   "released": "2026-01-15"
+  },
+  {
+   "version": "2.1.9",
+   "released": "2026-01-15"
+  },
+  {
+   "version": "2.1.10",
+   "released": "2026-01-17"
+  },
+  {
+   "version": "2.1.11",
+   "released": "2026-01-17"
+  },
+  {
+   "version": "2.1.12",
+   "released": "2026-01-17"
+  },
+  {
+   "version": "2.1.14",
+   "released": "2026-01-20"
+  },
+  {
+   "version": "2.1.15",
+   "released": "2026-01-21"
+  },
+  {
+   "version": "2.1.16",
+   "released": "2026-01-22"
+  },
+  {
+   "version": "2.1.17",
+   "released": "2026-01-22"
+  },
+  {
+   "version": "2.1.18",
+   "released": "2026-01-22"
+  },
+  {
+   "version": "2.1.19",
+   "released": "2026-01-23"
+  },
+  {
+   "version": "2.1.20",
+   "released": "2026-01-27"
+  },
+  {
+   "version": "2.1.21",
+   "released": "2026-01-28"
+  },
+  {
+   "version": "2.1.22",
+   "released": "2026-01-28"
+  },
+  {
+   "version": "2.1.23",
+   "released": "2026-01-29"
+  },
+  {
+   "version": "2.1.25",
+   "released": "2026-01-29"
+  },
+  {
+   "version": "2.1.26",
+   "released": "2026-01-30"
+  },
+  {
+   "version": "2.1.27",
+   "released": "2026-01-30"
+  },
+  {
+   "version": "2.1.28",
+   "released": "2026-01-31"
+  },
+  {
+   "version": "2.1.29",
+   "released": "2026-01-31"
+  },
+  {
+   "version": "2.1.30",
+   "released": "2026-02-03"
+  },
+  {
+   "version": "2.1.31",
+   "released": "2026-02-04"
+  },
+  {
+   "version": "2.1.32",
+   "released": "2026-02-05"
+  },
+  {
+   "version": "2.1.33",
+   "released": "2026-02-06"
+  },
+  {
+   "version": "2.1.34",
+   "released": "2026-02-06"
+  },
+  {
+   "version": "2.1.36",
+   "released": "2026-02-07"
+  },
+  {
+   "version": "2.1.37",
+   "released": "2026-02-07"
+  },
+  {
+   "version": "2.1.38",
+   "released": "2026-02-10"
+  },
+  {
+   "version": "2.1.39",
+   "released": "2026-02-10"
+  },
+  {
+   "version": "2.1.40",
+   "released": "2026-02-12"
+  },
+  {
+   "version": "2.1.41",
+   "released": "2026-02-13"
+  },
+  {
+   "version": "2.1.42",
+   "released": "2026-02-13"
+  },
+  {
+   "version": "2.1.44",
+   "released": "2026-02-16"
+  },
+  {
+   "version": "2.1.45",
+   "released": "2026-02-17"
+  },
+  {
+   "version": "2.1.47",
+   "released": "2026-02-18"
+  },
+  {
+   "version": "2.1.48",
+   "released": "2026-02-19"
+  },
+  {
+   "version": "2.1.49",
+   "released": "2026-02-19"
+  },
+  {
+   "version": "2.1.50",
+   "released": "2026-02-20"
+  },
+  {
+   "version": "2.1.51",
+   "released": "2026-02-23"
+  },
+  {
+   "version": "2.1.52",
+   "released": "2026-02-24"
+  },
+  {
+   "version": "2.1.53",
+   "released": "2026-02-24"
+  },
+  {
+   "version": "2.1.54",
+   "released": "2026-02-25"
+  },
+  {
+   "version": "2.1.55",
+   "released": "2026-02-25"
+  },
+  {
+   "version": "2.1.56",
+   "released": "2026-02-25"
+  },
+  {
+   "version": "2.1.58",
+   "released": "2026-02-25"
+  },
+  {
+   "version": "2.1.59",
+   "released": "2026-02-25"
+  },
+  {
+   "version": "2.1.61",
+   "released": "2026-02-26"
+  },
+  {
+   "version": "2.1.62",
+   "released": "2026-02-27"
+  },
+  {
+   "version": "2.1.63",
+   "released": "2026-02-28"
+  },
+  {
+   "version": "2.1.64",
+   "released": "2026-03-03"
+  },
+  {
+   "version": "2.1.66",
+   "released": "2026-03-04"
+  },
+  {
+   "version": "2.1.67",
+   "released": "2026-03-04"
+  },
+  {
+   "version": "2.1.68",
+   "released": "2026-03-04"
+  },
+  {
+   "version": "2.1.69",
+   "released": "2026-03-04"
+  },
+  {
+   "version": "2.1.70",
+   "released": "2026-03-06"
+  },
+  {
+   "version": "2.1.71",
+   "released": "2026-03-06"
+  },
+  {
+   "version": "2.1.72",
+   "released": "2026-03-09"
+  },
+  {
+   "version": "2.1.73",
+   "released": "2026-03-11"
+  },
+  {
+   "version": "2.1.74",
+   "released": "2026-03-11"
+  },
+  {
+   "version": "2.1.75",
+   "released": "2026-03-13"
+  },
+  {
+   "version": "2.1.76",
+   "released": "2026-03-14"
+  },
+  {
+   "version": "2.1.77",
+   "released": "2026-03-16"
+  },
+  {
+   "version": "2.1.78",
+   "released": "2026-03-17"
+  },
+  {
+   "version": "2.1.79",
+   "released": "2026-03-18"
+  },
+  {
+   "version": "2.1.80",
+   "released": "2026-03-19"
+  },
+  {
+   "version": "2.1.81",
+   "released": "2026-03-20"
+  },
+  {
+   "version": "2.1.83",
+   "released": "2026-03-24"
+  },
+  {
+   "version": "2.1.84",
+   "released": "2026-03-25"
+  },
+  {
+   "version": "2.1.85",
+   "released": "2026-03-26"
+  },
+  {
+   "version": "2.1.86",
+   "released": "2026-03-27"
+  },
+  {
+   "version": "2.1.87",
+   "released": "2026-03-29"
+  },
+  {
+   "version": "2.1.89",
+   "released": "2026-03-31"
+  },
+  {
+   "version": "2.1.90",
+   "released": "2026-04-01"
+  },
+  {
+   "version": "2.1.91",
+   "released": "2026-04-02"
+  },
+  {
+   "version": "2.1.92",
+   "released": "2026-04-04"
+  },
+  {
+   "version": "2.1.94",
+   "released": "2026-04-07"
+  },
+  {
+   "version": "2.1.96",
+   "released": "2026-04-08"
+  },
+  {
+   "version": "2.1.97",
+   "released": "2026-04-08"
+  },
+  {
+   "version": "2.1.98",
+   "released": "2026-04-09"
+  },
+  {
+   "version": "2.1.100",
+   "released": "2026-04-10"
+  },
+  {
+   "version": "2.1.101",
+   "released": "2026-04-10"
+  },
+  {
+   "version": "2.1.104",
+   "released": "2026-04-12"
+  },
+  {
+   "version": "2.1.105",
+   "released": "2026-04-13"
+  },
+  {
+   "version": "2.1.107",
+   "released": "2026-04-14"
+  },
+  {
+   "version": "2.1.108",
+   "released": "2026-04-14"
+  },
+  {
+   "version": "2.1.109",
+   "released": "2026-04-15"
+  },
+  {
+   "version": "2.1.110",
+   "released": "2026-04-15"
+  },
+  {
+   "version": "2.1.111",
+   "released": "2026-04-16"
+  },
+  {
+   "version": "2.1.112",
+   "released": "2026-04-16"
+  },
+  {
+   "version": "2.1.113",
+   "released": "2026-04-17"
+  },
+  {
+   "version": "2.1.114",
+   "released": "2026-04-17"
+  },
+  {
+   "version": "2.1.116",
+   "released": "2026-04-20"
+  },
+  {
+   "version": "2.1.117",
+   "released": "2026-04-21"
+  },
+  {
+   "version": "2.1.118",
+   "released": "2026-04-22"
+  },
+  {
+   "version": "2.1.119",
+   "released": "2026-04-23"
+  },
+  {
+   "version": "2.1.120",
+   "released": "2026-04-24"
+  },
+  {
+   "version": "2.1.121",
+   "released": "2026-04-27"
+  },
+  {
+   "version": "2.1.122",
+   "released": "2026-04-28"
+  },
+  {
+   "version": "2.1.123",
+   "released": "2026-04-29"
+  },
+  {
+   "version": "2.1.124",
+   "released": "2026-04-30"
+  },
+  {
+   "version": "2.1.126",
+   "released": "2026-04-30"
+  },
+  {
+   "version": "2.1.128",
+   "released": "2026-05-04"
+  },
+  {
+   "version": "2.1.129",
+   "released": "2026-05-05"
+  },
+  {
+   "version": "2.1.131",
+   "released": "2026-05-06"
+  },
+  {
+   "version": "2.1.132",
+   "released": "2026-05-06"
+  },
+  {
+   "version": "2.1.133",
+   "released": "2026-05-07"
+  },
+  {
+   "version": "2.1.136",
+   "released": "2026-05-08"
+  },
+  {
+   "version": "2.1.137",
+   "released": "2026-05-09"
+  },
+  {
+   "version": "2.1.138",
+   "released": "2026-05-09"
+  },
+  {
+   "version": "2.1.139",
+   "released": "2026-05-11"
+  },
+  {
+   "version": "2.1.140",
+   "released": "2026-05-12"
+  },
+  {
+   "version": "2.1.141",
+   "released": "2026-05-13"
+  },
+  {
+   "version": "2.1.142",
+   "released": "2026-05-14"
+  },
+  {
+   "version": "2.1.143",
+   "released": "2026-05-15"
+  },
+  {
+   "version": "2.1.144",
+   "released": "2026-05-18"
+  },
+  {
+   "version": "2.1.145",
+   "released": "2026-05-19"
+  },
+  {
+   "version": "2.1.146",
+   "released": "2026-05-20"
+  },
+  {
+   "version": "2.1.147",
+   "released": "2026-05-21"
+  },
+  {
+   "version": "2.1.148",
+   "released": "2026-05-22"
+  },
+  {
+   "version": "2.1.149",
+   "released": "2026-05-22"
+  },
+  {
+   "version": "2.1.150",
+   "released": "2026-05-23"
+  },
+  {
+   "version": "2.1.152",
+   "released": "2026-05-26"
+  },
+  {
+   "version": "2.1.153",
+   "released": "2026-05-27"
+  },
+  {
+   "version": "2.1.154",
+   "released": "2026-05-28"
+  },
+  {
+   "version": "2.1.156",
+   "released": "2026-05-28"
+  },
+  {
+   "version": "2.1.157",
+   "released": "2026-05-29"
+  },
+  {
+   "version": "2.1.158",
+   "released": "2026-05-30"
+  },
+  {
+   "version": "2.1.159",
+   "released": "2026-05-31"
+  },
+  {
+   "version": "2.1.160",
+   "released": "2026-06-01"
+  },
+  {
+   "version": "2.1.161",
+   "released": "2026-06-02"
+  },
+  {
+   "version": "2.1.162",
+   "released": "2026-06-03"
+  },
+  {
+   "version": "2.1.163",
+   "released": "2026-06-04"
+  },
+  {
+   "version": "2.1.165",
+   "released": "2026-06-05"
+  },
+  {
+   "version": "2.1.166",
+   "released": "2026-06-05"
+  },
+  {
+   "version": "2.1.167",
+   "released": "2026-06-06"
+  },
+  {
+   "version": "2.1.168",
+   "released": "2026-06-06"
+  },
+  {
+   "version": "2.1.169",
+   "released": "2026-06-08"
+  },
+  {
+   "version": "2.1.170",
+   "released": "2026-06-09"
+  },
+  {
+   "version": "2.1.172",
+   "released": "2026-06-10"
+  },
+  {
+   "version": "2.1.173",
+   "released": "2026-06-11"
+  },
+  {
+   "version": "2.1.174",
+   "released": "2026-06-11"
+  },
+  {
+   "version": "2.1.175",
+   "released": "2026-06-12"
+  },
+  {
+   "version": "2.1.176",
+   "released": "2026-06-12"
+  },
+  {
+   "version": "2.1.177",
+   "released": "2026-06-13"
+  },
+  {
+   "version": "2.1.178",
+   "released": "2026-06-15"
+  },
+  {
+   "version": "2.1.179",
+   "released": "2026-06-16"
+  },
+  {
+   "version": "2.1.181",
+   "released": "2026-06-17"
+  },
+  {
+   "version": "2.1.182",
+   "released": "2026-06-18"
+  },
+  {
+   "version": "2.1.183",
+   "released": "2026-06-19"
+  },
+  {
+   "version": "2.1.185",
+   "released": "2026-06-20"
+  },
+  {
+   "version": "2.1.186",
+   "released": "2026-06-22"
+  },
+  {
+   "version": "2.1.187",
+   "released": "2026-06-23"
+  },
+  {
+   "version": "2.1.190",
+   "released": "2026-06-24"
+  },
+  {
+   "version": "2.1.191",
+   "released": "2026-06-24"
+  },
+  {
+   "version": "2.1.193",
+   "released": "2026-06-25"
+  },
+  {
+   "version": "2.1.195",
+   "released": "2026-06-26"
+  },
+  {
+   "version": "2.1.196",
+   "released": "2026-06-29"
+  },
+  {
+   "version": "2.1.197",
+   "released": "2026-06-30"
+  },
+  {
+   "version": "2.1.198",
+   "released": "2026-07-01"
+  },
+  {
+   "version": "2.1.199",
+   "released": "2026-07-02"
+  },
+  {
+   "version": "2.1.200",
+   "released": "2026-07-03"
+  },
+  {
+   "version": "2.1.201",
+   "released": "2026-07-03"
+  },
+  {
+   "version": "2.1.202",
+   "released": "2026-07-06"
+  },
+  {
+   "version": "2.1.203",
+   "released": "2026-07-07"
+  },
+  {
+   "version": "2.1.204",
+   "released": "2026-07-08"
+  },
+  {
+   "version": "2.1.205",
+   "released": "2026-07-08"
+  },
+  {
+   "version": "2.1.206",
+   "released": "2026-07-09"
+  },
+  {
+   "version": "2.1.207",
+   "released": "2026-07-10"
+  },
+  {
+   "version": "2.1.208",
+   "released": "2026-07-13"
+  },
+  {
+   "version": "2.1.209",
+   "released": "2026-07-14"
+  },
+  {
+   "version": "2.1.210",
+   "released": "2026-07-14"
+  },
+  {
+   "version": "2.1.211",
+   "released": "2026-07-15"
+  },
+  {
+   "version": "2.1.212",
+   "released": "2026-07-16"
+  },
+  {
+   "version": "2.1.213",
+   "released": "2026-07-17"
+  },
+  {
+   "version": "2.1.214",
+   "released": "2026-07-18"
+  },
+  {
+   "version": "2.1.215",
+   "released": "2026-07-19"
+  },
+  {
+   "version": "2.1.216",
+   "released": "2026-07-20"
+  },
+  {
+   "version": "2.1.217",
+   "released": "2026-07-21"
+  },
+  {
+   "version": "2.1.218",
+   "released": "2026-07-22"
+  },
+  {
+   "version": "2.1.219",
+   "released": "2026-07-24"
+  },
+  {
+   "version": "2.1.220",
+   "released": "2026-07-24"
+  },
+  {
+   "version": "2.1.221",
+   "released": "2026-08-03"
+  },
+  {
+   "version": "2.1.222",
+   "released": "2026-08-04"
+  },
+  {
+   "version": "2.1.223",
+   "released": "2026-08-05"
+  },
+  {
+   "version": "2.1.224",
+   "released": "2026-08-07"
+  },
+  {
+   "version": "2.1.225",
+   "released": "2026-08-07"
+  },
+  {
+   "version": "2.1.226",
+   "released": "2026-08-08"
+  },
+  {
+   "version": "2.1.227",
+   "released": "2026-08-10"
+  },
+  {
+   "version": "2.1.228",
+   "released": "2026-08-11"
+  },
+  {
+   "version": "2.1.229",
+   "released": "2026-08-12"
+  },
+  {
+   "version": "2.1.231",
+   "released": "2026-08-13"
+  },
+  {
+   "version": "2.1.232",
+   "released": "2026-08-13"
+  },
+  {
+   "version": "2.1.233",
+   "released": "2026-08-14"
+  },
+  {
+   "version": "2.1.234",
+   "released": "2026-08-17"
+  },
+  {
+   "version": "2.1.235",
+   "released": "2026-08-18"
+  },
+  {
+   "version": "2.1.236",
+   "released": "2026-08-19"
+  },
+  {
+   "version": "2.1.237",
+   "released": "2026-08-19"
+  },
+  {
+   "version": "2.1.238",
+   "released": "2026-08-20"
+  },
+  {
+   "version": "2.1.239",
+   "released": "2026-08-21"
+  },
+  {
+   "version": "2.1.240",
+   "released": "2026-08-22"
+  },
+  {
+   "version": "2.1.241",
+   "released": "2026-08-22"
+  },
+  {
+   "version": "2.1.242",
+   "released": "2026-08-24"
+  },
+  {
+   "version": "2.1.243",
+   "released": "2026-08-24"
+  },
+  {
+   "version": "2.1.245",
+   "released": "2026-08-25"
+  },
+  {
+   "version": "2.1.246",
+   "released": "2026-08-25"
+  },
+  {
+   "version": "2.1.247",
+   "released": "2026-08-26"
+  },
+  {
+   "version": "2.1.248",
+   "released": "2026-08-27"
+  },
+  {
+   "version": "2.1.250",
+   "released": "2026-08-27"
+  },
+  {
+   "version": "2.1.251",
+   "released": "2026-08-28"
+  },
+  {
+   "version": "2.1.252",
+   "released": "2026-08-31"
+  },
+  {
+   "version": "2.1.257",
+   "released": "2026-09-01"
+  },
+  {
+   "version": "2.1.258",
+   "released": "2026-09-01"
+  },
+  {
+   "version": "2.1.259",
+   "released": "2026-09-02"
+  },
+  {
+   "version": "2.1.260",
+   "released": "2026-09-03"
+  },
+  {
+   "version": "2.1.261",
+   "released": "2026-09-04"
+  },
+  {
+   "version": "2.1.263",
+   "released": "2026-09-06"
+  },
+  {
+   "version": "2.1.265",
+   "released": "2026-09-08"
+  },
+  {
+   "version": "2.1.266",
+   "released": "2026-09-08"
+  },
+  {
+   "version": "2.1.267",
+   "released": "2026-09-09"
+  },
+  {
+   "version": "2.1.268",
+   "released": "2026-09-10"
+  },
+  {
+   "version": "2.1.269",
+   "released": "2026-09-11"
+  },
+  {
+   "version": "2.1.270",
+   "released": "2026-09-12"
+  },
+  {
+   "version": "2.1.271",
+   "released": "2026-09-14"
+  },
+  {
+   "version": "2.1.272",
+   "released": "2026-09-14"
+  },
+  {
+   "version": "2.1.273",
+   "released": "2026-09-15"
+  },
+  {
+   "version": "2.1.274",
+   "released": "2026-09-16"
+  },
+  {
+   "version": "2.1.275",
+   "released": "2026-09-17"
+  },
+  {
+   "version": "2.1.276",
+   "released": "2026-09-18"
+  },
+  {
+   "version": "2.1.277",
+   "released": "2026-09-18"
+  },
+  {
+   "version": "2.1.278",
+   "released": "2026-09-19"
+  },
+  {
+   "version": "2.1.280",
+   "released": "2026-09-22"
+  },
+  {
+   "version": "2.1.281",
+   "released": "2026-09-23"
+  },
+  {
+   "version": "2.1.282",
+   "released": "2026-09-24"
+  },
+  {
+   "version": "2.1.283",
+   "released": "2026-09-25"
+  },
+  {
+   "version": "2.1.284",
+   "released": "2026-09-28"
+  },
+  {
+   "version": "2.1.285",
+   "released": "2026-09-29"
+  },
+  {
+   "version": "2.1.286",
+   "released": "2026-09-30"
+  },
+  {
+   "version": "2.1.287",
+   "released": "2026-10-01"
+  },
+  {
+   "version": "2.1.288",
+   "released": "2026-10-02"
+  },
+  {
+   "version": "2.1.289",
+   "released": "2026-10-03"
+  },
+  {
+   "version": "2.1.290",
+   "released": "2026-10-05"
+  },
+  {
+   "version": "2.1.291",
+   "released": "2026-10-06"
+  },
+  {
+   "version": "2.1.292",
+   "released": "2026-10-06"
+  },
+  {
+   "version": "2.1.293",
+   "released": "2026-10-07"
+  },
+  {
+   "version": "2.1.294",
+   "released": "2026-10-08"
+  },
+  {
+   "version": "2.1.295",
+   "released": "2026-10-08"
+  },
+  {
+   "version": "2.1.296",
+   "released": "2026-10-09"
+  },
+  {
+   "version": "2.1.299",
+   "released": "2026-10-14"
+  },
+  {
+   "version": "2.1.300",
+   "released": "2026-10-14"
+  },
+  {
+   "version": "2.1.301",
+   "released": "2026-10-15"
+  },
+  {
+   "version": "2.1.302",
+   "released": "2026-10-16"
+  },
+  {
+   "version": "2.1.303",
+   "released": "2026-10-18"
+  },
+  {
+   "version": "2.1.304",
+   "released": "2026-10-19"
+  },
+  {
+   "version": "2.1.305",
+   "released": "2026-10-20"
+  },
+  {
+   "version": "2.1.306",
+   "released": "2026-10-21"
+  },
+  {
+   "version": "2.1.307",
+   "released": "2026-10-21"
+  },
+  {
+   "version": "2.1.308",
+   "released": "2026-10-22"
+  },
+  {
+   "version": "2.1.309",
+   "released": "2026-10-22"
+  },
+  {
+   "version": "2.1.310",
+   "released": "2026-10-23"
+  },
+  {
+   "version": "2.1.311",
+   "released": "2026-10-26"
+  },
+  {
+   "version": "2.1.312",
+   "released": "2026-10-27"
+  },
+  {
+   "version": "2.1.314",
+   "released": "2026-10-30"
+  },
+  {
+   "version": "2.1.315",
+   "released": "2026-10-30"
+  },
+  {
+   "version": "2.1.316",
+   "released": "2026-10-31"
+  },
+  {
+   "version": "2.1.317",
+   "released": "2026-11-02"
+  },
+  {
+   "version": "2.1.318",
+   "released": "2026-11-03"
+  },
+  {
+   "version": "2.1.319",
+   "released": "2026-11-06"
+  },
+  {
+   "version": "2.1.321",
+   "released": "2026-11-09"
+  },
+  {
+   "version": "2.1.322",
+   "released": "2026-11-10"
+  },
+  {
+   "version": "2.1.323",
+   "released": "2026-11-12"
+  },
+  {
+   "version": "2.1.324",
+   "released": "2026-11-13"
+  },
+  {
+   "version": "2.1.325",
+   "released": "2026-11-13"
+  },
+  {
+   "version": "2.1.326",
+   "released": "2026-11-16"
+  },
+  {
+   "version": "2.1.327",
+   "released": "2026-11-17"
+  },
+  {
+   "version": "2.1.328",
+   "released": "2026-11-18"
+  },
+  {
+   "version": "2.1.329",
+   "released": "2026-11-19"
+  },
+  {
+   "version": "2.1.330",
+   "released": "2026-11-20"
+  },
+  {
+   "version": "2.1.331",
+   "released": "2026-11-23"
+  },
+  {
+   "version": "2.1.332",
+   "released": "2026-11-24"
+  },
+  {
+   "version": "2.1.333",
+   "released": "2026-11-30"
+  },
+  {
+   "version": "2.1.334",
+   "released": "2026-12-01"
+  },
+  {
+   "version": "2.1.335",
+   "released": "2026-12-02"
+  },
+  {
+   "version": "2.1.336",
+   "released": "2026-12-03"
+  },
+  {
+   "version": "2.1.337",
+   "released": "2026-12-04"
+  },
+  {
+   "version": "2.1.339",
+   "released": "2026-12-07"
+  },
+  {
+   "version": "2.1.340",
+   "released": "2026-12-08"
+  },
+  {
+   "version": "2.1.341",
+   "released": "2026-12-09"
+  },
+  {
+   "version": "2.1.345",
+   "released": "2026-12-10"
+  }
+ ],
+ "items": {
+  "attachment:agent_listing_delta": [
+   [
+    "2.1.84",
+    null
+   ]
+  ],
+  "attachment:auto_mode": [
+   [
+    "2.1.72",
+    null
+   ]
+  ],
+  "attachment:auto_mode_exit": [
+   [
+    "2.1.72",
+    null
+   ]
+  ],
+  "attachment:batching_reminder_sent": [
+   [
+    "2.1.236",
+    null
+   ]
+  ],
+  "attachment:command_permissions": [
+   [
+    "1.0.25",
+    null
+   ]
+  ],
+  "attachment:compact_file_reference": [
+   [
+    "1.0.85",
+    null
+   ]
+  ],
+  "attachment:credential_org": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "attachment:critical_system_reminder": [
+   [
+    "2.0.58",
+    null
+   ]
+  ],
+  "attachment:date": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "attachment:date_change": [
+   [
+    "1.0.38",
+    null
+   ]
+  ],
+  "attachment:deferred_tools_delta": [
+   [
+    "2.1.69",
+    null
+   ]
+  ],
+  "attachment:deferred_tools_record": [
+   [
+    "2.1.259",
+    null
+   ]
+  ],
+  "attachment:directory": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "attachment:edited_text_file": [
+   [
+    "0.2.125",
+    null
+   ]
+  ],
+  "attachment:environment": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "attachment:file": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "attachment:hook_additional_context": [
+   [
+    "2.0.17",
+    null
+   ]
+  ],
+  "attachment:hook_success": [
+   [
+    "1.0.114",
+    "1.0.119"
+   ],
+   [
+    "2.0.17",
+    null
+   ]
+  ],
+  "attachment:instructions": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "attachment:invoked_skills": [
+   [
+    "2.0.72",
+    null
+   ]
+  ],
+  "attachment:mcp_instructions_delta": [
+   [
+    "2.1.70",
+    null
+   ]
+  ],
+  "attachment:model": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "attachment:nested_memory": [
+   [
+    "0.2.107",
+    null
+   ]
+  ],
+  "attachment:output_style": [
+   [
+    "1.0.78",
+    null
+   ]
+  ],
+  "attachment:output_style_instructions": [
+   [
+    "2.1.251",
+    null
+   ]
+  ],
+  "attachment:pdf_reference": [
+   [
+    "2.1.30",
+    null
+   ]
+  ],
+  "attachment:plan_mode": [
+   [
+    "1.0.7",
+    null
+   ]
+  ],
+  "attachment:plan_mode_exit": [
+   [
+    "2.0.62",
+    null
+   ]
+  ],
+  "attachment:prompt_snapshot": [
+   [
+    "2.1.252",
+    null
+   ]
+  ],
+  "attachment:queued_command": [
+   [
+    "0.2.108",
+    null
+   ]
+  ],
+  "attachment:read_truncation_notice": [
+   [
+    "2.1.205",
+    null
+   ]
+  ],
+  "attachment:remote_session_change": [
+   [
+    "2.1.257",
+    null
+   ]
+  ],
+  "attachment:session_context": [
+   [
+    "2.1.6",
+    "2.1.6"
+   ],
+   [
+    "2.1.16",
+    "2.1.47"
+   ],
+   [
+    "2.1.51",
+    "2.1.63"
+   ],
+   [
+    "2.1.66",
+    "2.1.68"
+   ],
+   [
+    "2.1.77",
+    null
+   ]
+  ],
+  "attachment:silent_turn_reminder": [
+   [
+    "2.1.236",
+    null
+   ]
+  ],
+  "attachment:skill_listing": [
+   [
+    "2.1.23",
+    null
+   ]
+  ],
+  "attachment:task_reminder": [
+   [
+    "2.1.3",
+    null
+   ]
+  ],
+  "attachment:task_status": [
+   [
+    "1.0.69",
+    "1.0.110"
+   ],
+   [
+    "1.0.118",
+    null
+   ]
+  ],
+  "attachment:thinking_drop": [
+   [
+    "2.1.275",
+    null
+   ]
+  ],
+  "attachment:total_tokens_reminder": [
+   [
+    "2.1.176",
+    null
+   ]
+  ],
+  "attachment:ultra_effort_enter": [
+   [
+    "2.1.154",
+    null
+   ]
+  ],
+  "attachment:ultra_effort_exit": [
+   [
+    "2.1.154",
+    null
+   ]
+  ],
+  "attachment:unknown_command_fallback": [
+   [
+    "2.1.273",
+    null
+   ]
+  ],
+  "control:apply_flag_settings": [
+   [
+    "2.1.50",
+    null
+   ]
+  ],
+  "control:background_tasks": [
+   [
+    "1.0.69",
+    "1.0.110"
+   ],
+   [
+    "2.1.121",
+    null
+   ]
+  ],
+  "control:can_use_tool": [
+   [
+    "1.0.59",
+    null
+   ]
+  ],
+  "control:cancel_async_message": [
+   [
+    "2.1.76",
+    null
+   ]
+  ],
+  "control:channel_enable": [
+   [
+    "2.1.84",
+    null
+   ]
+  ],
+  "control:claim_session": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:claude_authenticate": [
+   [
+    "2.1.77",
+    null
+   ]
+  ],
+  "control:claude_oauth_callback": [
+   [
+    "2.1.77",
+    null
+   ]
+  ],
+  "control:claude_oauth_wait_for_completion": [
+   [
+    "2.1.78",
+    null
+   ]
+  ],
+  "control:comparison_fork": [
+   [
+    "2.1.327",
+    null
+   ]
+  ],
+  "control:decide_held_peer_message": [
+   [
+    "2.1.332",
+    null
+   ]
+  ],
+  "control:dictate": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "control:elicitation": [
+   [
+    "1.0.35",
+    null
+   ]
+  ],
+  "control:end_session": [
+   [
+    "2.1.72",
+    null
+   ]
+  ],
+  "control:end_tags": [
+   [
+    "2.1.336",
+    null
+   ]
+  ],
+  "control:export_conversation": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "control:file_suggestions": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "control:generate_session_title": [
+   [
+    "2.1.74",
+    null
+   ]
+  ],
+  "control:get_binary_version": [
+   [
+    "2.1.119",
+    null
+   ]
+  ],
+  "control:get_chrome_browsers": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "control:get_chrome_dialog": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "control:get_cloud_session": [
+   [
+    "2.1.307",
+    null
+   ]
+  ],
+  "control:get_cloud_session_transcript": [
+   [
+    "2.1.307",
+    null
+   ]
+  ],
+  "control:get_context_usage": [
+   [
+    "2.1.86",
+    null
+   ]
+  ],
+  "control:get_hooks_listing": [
+   [
+    "2.1.269",
+    null
+   ]
+  ],
+  "control:get_memory_dialog": [
+   [
+    "2.1.269",
+    null
+   ]
+  ],
+  "control:get_plan": [
+   [
+    "2.1.162",
+    null
+   ]
+  ],
+  "control:get_sandbox_dialog": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "control:get_session_cost": [
+   [
+    "2.1.118",
+    null
+   ]
+  ],
+  "control:get_settings": [
+   [
+    "2.1.69",
+    null
+   ]
+  ],
+  "control:get_skills_dialog": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "control:get_sp": [
+   [
+    "0.2.9",
+    "2.1.250"
+   ],
+   [
+    "2.1.274",
+    null
+   ]
+  ],
+  "control:get_spend_tags": [
+   [
+    "2.1.341",
+    null
+   ]
+  ],
+  "control:get_status": [
+   [
+    "2.0.71",
+    null
+   ]
+  ],
+  "control:get_task_output": [
+   [
+    "2.1.287",
+    null
+   ]
+  ],
+  "control:get_usage": [
+   [
+    "2.1.169",
+    null
+   ]
+  ],
+  "control:get_workspace_diff": [
+   [
+    "2.1.198",
+    null
+   ]
+  ],
+  "control:hook_callback": [
+   [
+    "1.0.85",
+    null
+   ]
+  ],
+  "control:host_auth_token_refresh": [
+   [
+    "2.1.145",
+    null
+   ]
+  ],
+  "control:initialize": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "control:interrupt": [
+   [
+    "1.0.45",
+    null
+   ]
+  ],
+  "control:list_cloud_sessions": [
+   [
+    "2.1.307",
+    null
+   ]
+  ],
+  "control:list_directory": [
+   [
+    "2.0.70",
+    "2.1.71"
+   ],
+   [
+    "2.1.81",
+    "2.1.104"
+   ],
+   [
+    "2.1.285",
+    null
+   ]
+  ],
+  "control:list_models": [
+   [
+    "2.1.198",
+    null
+   ]
+  ],
+  "control:list_permission_rules": [
+   [
+    "2.1.269",
+    null
+   ]
+  ],
+  "control:log_host_events": [
+   [
+    "2.1.330",
+    null
+   ]
+  ],
+  "control:mcp_authenticate": [
+   [
+    "2.1.51",
+    null
+   ]
+  ],
+  "control:mcp_call": [
+   [
+    "2.1.116",
+    null
+   ]
+  ],
+  "control:mcp_clear_auth": [
+   [
+    "2.1.51",
+    null
+   ]
+  ],
+  "control:mcp_message": [
+   [
+    "1.0.93",
+    null
+   ]
+  ],
+  "control:mcp_oauth_callback_url": [
+   [
+    "2.1.63",
+    null
+   ]
+  ],
+  "control:mcp_read_resource": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "control:mcp_reconnect": [
+   [
+    "2.1.7",
+    null
+   ]
+  ],
+  "control:mcp_set_servers": [
+   [
+    "2.0.70",
+    null
+   ]
+  ],
+  "control:mcp_status": [
+   [
+    "1.0.122",
+    null
+   ]
+  ],
+  "control:mcp_toggle": [
+   [
+    "2.1.7",
+    null
+   ]
+  ],
+  "control:message_rated": [
+   [
+    "2.1.89",
+    null
+   ]
+  ],
+  "control:oauth_token_refresh": [
+   [
+    "2.1.101",
+    null
+   ]
+  ],
+  "control:prompt_draft_activity": [
+   [
+    "2.1.326",
+    null
+   ]
+  ],
+  "control:read_file": [
+   [
+    "1.0.111",
+    null
+   ]
+  ],
+  "control:register_device_hooks": [
+   [
+    "2.1.236",
+    null
+   ]
+  ],
+  "control:register_repo_root": [
+   [
+    "2.1.166",
+    null
+   ]
+  ],
+  "control:reload_connectors": [
+   [
+    "2.1.327",
+    null
+   ]
+  ],
+  "control:reload_output_styles": [
+   [
+    "2.1.261",
+    null
+   ]
+  ],
+  "control:reload_plugins": [
+   [
+    "2.1.85",
+    null
+   ]
+  ],
+  "control:reload_skills": [
+   [
+    "2.1.152",
+    null
+   ]
+  ],
+  "control:remote_control": [
+   [
+    "2.1.63",
+    null
+   ]
+  ],
+  "control:remote_control_work_secret": [
+   [
+    "2.1.251",
+    null
+   ]
+  ],
+  "control:remote_plumbing_call": [
+   [
+    "2.1.247",
+    null
+   ]
+  ],
+  "control:remote_tool_call": [
+   [
+    "2.1.242",
+    null
+   ]
+  ],
+  "control:remote_tools_announce": [
+   [
+    "2.1.247",
+    null
+   ]
+  ],
+  "control:remote_tools_probe": [
+   [
+    "2.1.247",
+    null
+   ]
+  ],
+  "control:remote_tools_reannounce": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "control:rename_session": [
+   [
+    "2.1.78",
+    "2.1.96"
+   ],
+   [
+    "2.1.110",
+    null
+   ]
+  ],
+  "control:request_user_dialog": [
+   [
+    "2.1.101",
+    null
+   ]
+  ],
+  "control:rewind_files": [
+   [
+    "2.0.63",
+    null
+   ]
+  ],
+  "control:seed_read_state": [
+   [
+    "2.1.83",
+    null
+   ]
+  ],
+  "control:select_chrome_browser": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "control:set_chrome_browser_hints": [
+   [
+    "2.1.274",
+    null
+   ]
+  ],
+  "control:set_color": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "control:set_cwd": [
+   [
+    "0.2.36",
+    null
+   ]
+  ],
+  "control:set_has_subscribers": [
+   [
+    "2.1.319",
+    null
+   ]
+  ],
+  "control:set_host_prompt_open": [
+   [
+    "2.1.333",
+    null
+   ]
+  ],
+  "control:set_max_thinking_tokens": [
+   [
+    "2.0.22",
+    null
+   ]
+  ],
+  "control:set_mcp_permission_mode_override": [
+   [
+    "2.1.182",
+    null
+   ]
+  ],
+  "control:set_message_waiting": [
+   [
+    "2.1.326",
+    null
+   ]
+  ],
+  "control:set_model": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "control:set_peer_delivery": [
+   [
+    "2.1.332",
+    null
+   ]
+  ],
+  "control:set_permission_mode": [
+   [
+    "1.0.85",
+    null
+   ]
+  ],
+  "control:set_prompt_suggestions_paused": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "control:set_sp": [
+   [
+    "0.2.9",
+    "2.1.250"
+   ],
+   [
+    "2.1.336",
+    null
+   ]
+  ],
+  "control:set_spend_tags": [
+   [
+    "2.1.336",
+    null
+   ]
+  ],
+  "control:side_question": [
+   [
+    "2.0.72",
+    null
+   ]
+  ],
+  "control:start_shell_task": [
+   [
+    "2.1.312",
+    null
+   ]
+  ],
+  "control:stop_task": [
+   [
+    "2.1.41",
+    null
+   ]
+  ],
+  "control:submit_feedback": [
+   [
+    "2.1.120",
+    null
+   ]
+  ],
+  "control:submit_survey_feedback": [
+   [
+    "2.1.309",
+    null
+   ]
+  ],
+  "control:terminated": [
+   [
+    "0.2.83",
+    null
+   ]
+  ],
+  "control:turn_handoff": [
+   [
+    "2.1.271",
+    null
+   ]
+  ],
+  "control:ui_attach": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_client_fault": [
+   [
+    "2.1.289",
+    null
+   ]
+  ],
+  "control:ui_client_module": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_client_press": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_close": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_copy": [
+   [
+    "2.1.284",
+    null
+   ]
+  ],
+  "control:ui_detach": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_input": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_message": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_pane_focus": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_pane_show": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_press": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_prompt_autocomplete": [
+   [
+    "2.1.292",
+    null
+   ]
+  ],
+  "control:ui_prompt_edit": [
+   [
+    "2.1.285",
+    null
+   ]
+  ],
+  "control:ui_prompt_fill": [
+   [
+    "2.1.284",
+    null
+   ]
+  ],
+  "control:ui_prompt_paint": [
+   [
+    "2.1.311",
+    null
+   ]
+  ],
+  "control:ui_prompt_read": [
+   [
+    "2.1.284",
+    null
+   ]
+  ],
+  "control:ui_prompt_suggest": [
+   [
+    "2.1.284",
+    null
+   ]
+  ],
+  "control:ui_read_selection": [
+   [
+    "2.1.289",
+    null
+   ]
+  ],
+  "control:ui_render": [
+   [
+    "2.1.271",
+    null
+   ]
+  ],
+  "control:ui_select": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "control:ui_view": [
+   [
+    "2.1.333",
+    null
+   ]
+  ],
+  "control:ultrareview_launch": [
+   [
+    "2.1.111",
+    null
+   ]
+  ],
+  "control:update_cloud_session": [
+   [
+    "2.1.327",
+    null
+   ]
+  ],
+  "control:update_queued_message": [
+   [
+    "2.1.329",
+    null
+   ]
+  ],
+  "control:update_settings": [
+   [
+    "2.1.257",
+    null
+   ]
+  ],
+  "control:upload_device_hook_template": [
+   [
+    "2.1.242",
+    null
+   ]
+  ],
+  "denial:automode-blocked": [
+   [
+    "2.1.186",
+    null
+   ]
+  ],
+  "denial:automode-parsing-error": [
+   [
+    "2.1.186",
+    null
+   ]
+  ],
+  "denial:automode-unavailable": [
+   [
+    "2.1.186",
+    null
+   ]
+  ],
+  "denial:cancelled": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "denial:interrupted": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "denial:permission-rule": [
+   [
+    "2.1.186",
+    null
+   ]
+  ],
+  "denial:user-rejected": [
+   [
+    "2.1.186",
+    null
+   ]
+  ],
+  "field:attachment": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "field:compactMetadata": [
+   [
+    "1.0.106",
+    "1.0.106"
+   ],
+   [
+    "1.0.109",
+    null
+   ]
+  ],
+  "field:customTitle": [
+   [
+    "2.0.41",
+    null
+   ]
+  ],
+  "field:cwd": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "field:gitBranch": [
+   [
+    "0.2.9",
+    "0.2.32"
+   ],
+   [
+    "1.0.54",
+    null
+   ]
+  ],
+  "field:isCompactSummary": [
+   [
+    "1.0.19",
+    null
+   ]
+  ],
+  "field:isMeta": [
+   [
+    "0.2.76",
+    null
+   ]
+  ],
+  "field:isSidechain": [
+   [
+    "0.2.83",
+    null
+   ]
+  ],
+  "field:lastPrompt": [
+   [
+    "2.1.69",
+    null
+   ]
+  ],
+  "field:mcpMeta": [
+   [
+    "2.1.19",
+    null
+   ]
+  ],
+  "field:message": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "field:origin": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "field:subtype": [
+   [
+    "0.2.76",
+    null
+   ]
+  ],
+  "field:timestamp": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "field:toolDenialKind": [
+   [
+    "2.1.186",
+    null
+   ]
+  ],
+  "field:toolUseResult": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "field:turnOrigin": [
+   [
+    "2.1.275",
+    null
+   ]
+  ],
+  "field:turnPosition": [
+   [
+    "2.1.284",
+    null
+   ]
+  ],
+  "field:type": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "field:uuid": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:additionalDirectories": [
+   [
+    "1.0.27",
+    null
+   ]
+  ],
+  "init:agentProgressSummaries": [
+   [
+    "2.1.72",
+    null
+   ]
+  ],
+  "init:agentSdkVersion": [
+   [
+    "1.0.128",
+    null
+   ]
+  ],
+  "init:agents": [
+   [
+    "0.2.32",
+    null
+   ]
+  ],
+  "init:appendSubagentSystemPrompt": [
+   [
+    "2.1.111",
+    null
+   ]
+  ],
+  "init:appendSystemPrompt": [
+   [
+    "0.2.117",
+    null
+   ]
+  ],
+  "init:attachServeRequest": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "init:cloudEchoBeforeInit": [
+   [
+    "2.1.328",
+    null
+   ]
+  ],
+  "init:cloudStatusBeforeInit": [
+   [
+    "2.1.327",
+    null
+   ]
+  ],
+  "init:codeRunningMcpTools": [
+   [
+    "2.1.304",
+    null
+   ]
+  ],
+  "init:disallowedTools": [
+   [
+    "0.2.83",
+    null
+   ]
+  ],
+  "init:excludeDynamicSections": [
+   [
+    "2.1.97",
+    null
+   ]
+  ],
+  "init:forwardNestedSubagentToolCalls": [
+   [
+    "2.1.290",
+    null
+   ]
+  ],
+  "init:forwardSubagentText": [
+   [
+    "2.1.119",
+    null
+   ]
+  ],
+  "init:hooks": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:ignored_count": [
+   [
+    "2.1.242",
+    null
+   ]
+  ],
+  "init:jsonSchema": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:keepsBypassHeld": [
+   [
+    "2.1.330",
+    null
+   ]
+  ],
+  "init:managedSettings": [
+   [
+    "0.2.80",
+    "0.2.92"
+   ],
+   [
+    "2.1.119",
+    null
+   ]
+  ],
+  "init:mcpServers": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:offersBypassSwitchBack": [
+   [
+    "2.1.330",
+    null
+   ]
+  ],
+  "init:outcome": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:perTaskStopAffordance": [
+   [
+    "2.1.246",
+    null
+   ]
+  ],
+  "init:planModeInstructions": [
+   [
+    "2.1.118",
+    null
+   ]
+  ],
+  "init:plugins": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:promptSuggestions": [
+   [
+    "2.1.48",
+    null
+   ]
+  ],
+  "init:rapidFollowupPreempt": [
+   [
+    "2.1.271",
+    null
+   ]
+  ],
+  "init:rendersChromeSetupOffer": [
+   [
+    "2.1.290",
+    null
+   ]
+  ],
+  "init:sdkMcpServerConfigs": [
+   [
+    "2.1.248",
+    null
+   ]
+  ],
+  "init:sdkMcpServerManifests": [
+   [
+    "2.1.265",
+    null
+   ]
+  ],
+  "init:sdkMcpServerManifestsOrigin": [
+   [
+    "2.1.286",
+    null
+   ]
+  ],
+  "init:sdkMcpServers": [
+   [
+    "1.0.119",
+    null
+   ]
+  ],
+  "init:settings": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:skills": [
+   [
+    "2.0.9",
+    null
+   ]
+  ],
+  "init:supportedDialogKinds": [
+   [
+    "2.1.169",
+    null
+   ]
+  ],
+  "init:systemPrompt": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:systemPromptSnapshot": [
+   [
+    "2.1.257",
+    null
+   ]
+  ],
+  "init:title": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:toolAliases": [
+   [
+    "2.1.142",
+    null
+   ]
+  ],
+  "init:trigger": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "init:webSearchIsolationExemptMcpServers": [
+   [
+    "2.1.122",
+    null
+   ]
+  ],
+  "init:workspaceTrust": [
+   [
+    "2.1.265",
+    null
+   ]
+  ],
+  "origin-key:body": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "origin-key:fireReason": [
+   [
+    "2.1.275",
+    null
+   ]
+  ],
+  "origin-key:from": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "origin-key:fromMode": [
+   [
+    "2.1.169",
+    null
+   ]
+  ],
+  "origin-key:handback": [
+   [
+    "2.1.242",
+    "2.1.252"
+   ],
+   [
+    "2.1.267",
+    null
+   ]
+  ],
+  "origin-key:handbackNote": [
+   [
+    "2.1.299",
+    null
+   ]
+  ],
+  "origin-key:handbackReportText": [
+   [
+    "2.1.299",
+    null
+   ]
+  ],
+  "origin-key:handbackToolUseId": [
+   [
+    "2.1.327",
+    null
+   ]
+  ],
+  "origin-key:hostInjected": [
+   [
+    "2.1.234",
+    null
+   ]
+  ],
+  "origin-key:kind": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "origin-key:msg_id": [
+   [
+    "2.1.196",
+    null
+   ]
+  ],
+  "origin-key:name": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "origin-key:producer": [
+   [
+    "2.1.169",
+    null
+   ]
+  ],
+  "origin-key:runId": [
+   [
+    "2.1.146",
+    null
+   ]
+  ],
+  "origin-key:senderTaskId": [
+   [
+    "2.1.178",
+    null
+   ]
+  ],
+  "origin-key:subkind": [
+   [
+    "2.1.213",
+    null
+   ]
+  ],
+  "origin-key:verifiedLocal": [
+   [
+    "2.1.323",
+    null
+   ]
+  ],
+  "origin-key:verifiedPeerPid": [
+   [
+    "2.1.216",
+    null
+   ]
+  ],
+  "origin:auto-continuation": [
+   [
+    "2.1.161",
+    null
+   ]
+  ],
+  "origin:channel": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "origin:composer": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "origin:coordinator": [
+   [
+    "0.2.76",
+    null
+   ]
+  ],
+  "origin:human": [
+   [
+    "0.2.123",
+    null
+   ]
+  ],
+  "origin:observer-activity": [
+   [
+    "2.1.200",
+    null
+   ]
+  ],
+  "origin:peer": [
+   [
+    "0.2.76",
+    null
+   ]
+  ],
+  "origin:person": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "origin:plugin": [
+   [
+    "0.2.119",
+    "1.0.34"
+   ],
+   [
+    "1.0.59",
+    null
+   ]
+  ],
+  "origin:remote": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "origin:suggestion": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "origin:task-notification": [
+   [
+    "2.0.66",
+    null
+   ]
+  ],
+  "origin:tool": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "origin:unclassified": [
+   [
+    "2.1.193",
+    null
+   ]
+  ],
+  "origin:voice-call": [
+   [
+    "2.1.319",
+    null
+   ]
+  ],
+  "record:agent-name": [
+   [
+    "2.1.7",
+    null
+   ]
+  ],
+  "record:ai-title": [
+   [
+    "2.1.74",
+    null
+   ]
+  ],
+  "record:api-request": [
+   [
+    "2.1.282",
+    null
+   ]
+  ],
+  "record:api-request-blob": [
+   [
+    "2.1.282",
+    null
+   ]
+  ],
+  "record:api-request-shape": [
+   [
+    "2.1.282",
+    null
+   ]
+  ],
+  "record:artifact-autoreact-ledger": [
+   [
+    "2.1.238",
+    null
+   ]
+  ],
+  "record:artifact-comment-monitor": [
+   [
+    "2.1.236",
+    null
+   ]
+  ],
+  "record:assistant": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "record:atis-latch": [
+   [
+    "2.1.235",
+    null
+   ]
+  ],
+  "record:attachment": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "record:cost-state": [
+   [
+    "2.1.246",
+    null
+   ]
+  ],
+  "record:custom-title": [
+   [
+    "2.0.41",
+    null
+   ]
+  ],
+  "record:data-flow-incomplete": [
+   [
+    "2.1.323",
+    null
+   ]
+  ],
+  "record:data-flow-records": [
+   [
+    "2.1.323",
+    null
+   ]
+  ],
+  "record:derived-from": [
+   [
+    "2.1.323",
+    null
+   ]
+  ],
+  "record:failed": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "record:file-history-delta": [
+   [
+    "2.1.208",
+    null
+   ]
+  ],
+  "record:file-history-snapshot": [
+   [
+    "1.0.120",
+    null
+   ]
+  ],
+  "record:fork-context-ref": [
+   [
+    "2.1.118",
+    null
+   ]
+  ],
+  "record:frame-link": [
+   [
+    "2.1.121",
+    "2.1.170"
+   ],
+   [
+    "2.1.187",
+    null
+   ]
+  ],
+  "record:last-prompt": [
+   [
+    "2.1.69",
+    null
+   ]
+  ],
+  "record:launched": [
+   [
+    "2.0.56",
+    "2.1.7"
+   ],
+   [
+    "2.1.14",
+    "2.1.45"
+   ],
+   [
+    "2.1.53",
+    "2.1.58"
+   ],
+   [
+    "2.1.77",
+    "2.1.78"
+   ],
+   [
+    "2.1.108",
+    null
+   ]
+  ],
+  "record:mode": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "record:permission-mode": [
+   [
+    "1.0.14",
+    null
+   ]
+  ],
+  "record:pr-link": [
+   [
+    "2.1.27",
+    null
+   ]
+  ],
+  "record:queue-operation": [
+   [
+    "2.0.30",
+    null
+   ]
+  ],
+  "record:relocated": [
+   [
+    "2.1.196",
+    null
+   ]
+  ],
+  "record:result": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "record:session-owner": [
+   [
+    "2.1.317",
+    null
+   ]
+  ],
+  "record:started": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "record:system": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "record:tools-used": [
+   [
+    "2.1.311",
+    null
+   ]
+  ],
+  "record:user": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "record:worktree-state": [
+   [
+    "2.1.81",
+    null
+   ]
+  ],
+  "system:agents_killed": [
+   [
+    "2.1.47",
+    null
+   ]
+  ],
+  "system:api_error": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "system:api_retry": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "system:away_summary": [
+   [
+    "2.1.89",
+    null
+   ]
+  ],
+  "system:background_tasks_changed": [
+   [
+    "2.1.203",
+    null
+   ]
+  ],
+  "system:bridge_metadata": [
+   [
+    "2.1.78",
+    "2.1.78"
+   ]
+  ],
+  "system:cloud_session_delta": [
+   [
+    "2.1.260",
+    null
+   ]
+  ],
+  "system:code_change_published": [
+   [
+    "2.1.216",
+    null
+   ]
+  ],
+  "system:commands_changed": [
+   [
+    "2.1.161",
+    null
+   ]
+  ],
+  "system:compact_boundary": [
+   [
+    "1.0.106",
+    "1.0.106"
+   ],
+   [
+    "1.0.109",
+    null
+   ]
+  ],
+  "system:control_request_progress": [
+   [
+    "2.1.198",
+    null
+   ]
+  ],
+  "system:dev_intent": [
+   [
+    "2.1.265",
+    "2.1.337"
+   ]
+  ],
+  "system:elicitation_complete": [
+   [
+    "2.1.63",
+    null
+   ]
+  ],
+  "system:feedback_draft_queued": [
+   [
+    "2.1.223",
+    null
+   ]
+  ],
+  "system:file_attachments_missing": [
+   [
+    "2.1.290",
+    null
+   ]
+  ],
+  "system:file_snapshot": [
+   [
+    "2.1.38",
+    null
+   ]
+  ],
+  "system:files_persisted": [
+   [
+    "2.1.30",
+    null
+   ]
+  ],
+  "system:hook_progress": [
+   [
+    "2.0.17",
+    null
+   ]
+  ],
+  "system:hook_response": [
+   [
+    "1.0.109",
+    null
+   ]
+  ],
+  "system:hook_started": [
+   [
+    "2.1.15",
+    null
+   ]
+  ],
+  "system:informational": [
+   [
+    "1.0.106",
+    "1.0.106"
+   ],
+   [
+    "1.0.109",
+    "2.1.9"
+   ],
+   [
+    "2.1.15",
+    null
+   ]
+  ],
+  "system:inherited_asks_settled": [
+   [
+    "2.1.311",
+    null
+   ]
+  ],
+  "system:init": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "system:instruction_size_warning": [
+   [
+    "2.1.288",
+    null
+   ]
+  ],
+  "system:late_allow_not_run": [
+   [
+    "2.1.326",
+    null
+   ]
+  ],
+  "system:local_command": [
+   [
+    "1.0.128",
+    null
+   ]
+  ],
+  "system:local_command_output": [
+   [
+    "2.1.63",
+    "2.1.337"
+   ]
+  ],
+  "system:memory_recall": [
+   [
+    "2.1.105",
+    null
+   ]
+  ],
+  "system:memory_saved": [
+   [
+    "2.1.77",
+    null
+   ]
+  ],
+  "system:mirror_error": [
+   [
+    "2.1.111",
+    null
+   ]
+  ],
+  "system:model_consent_fallback": [
+   [
+    "2.1.179",
+    null
+   ]
+  ],
+  "system:model_fallback": [
+   [
+    "2.1.128",
+    null
+   ]
+  ],
+  "system:model_refusal_fallback": [
+   [
+    "2.1.152",
+    null
+   ]
+  ],
+  "system:model_refusal_no_fallback": [
+   [
+    "2.1.193",
+    null
+   ]
+  ],
+  "system:notification": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "system:peer_message_hold": [
+   [
+    "2.1.271",
+    null
+   ]
+  ],
+  "system:per_turn_effort_changed": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "system:permission_check_status": [
+   [
+    "2.1.292",
+    null
+   ]
+  ],
+  "system:permission_denied": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "system:permission_retry": [
+   [
+    "2.1.89",
+    null
+   ]
+  ],
+  "system:plugin_install": [
+   [
+    "2.0.12",
+    null
+   ]
+  ],
+  "system:post_turn_summary": [
+   [
+    "2.1.85",
+    null
+   ]
+  ],
+  "system:read_divider": [
+   [
+    "2.1.119",
+    null
+   ]
+  ],
+  "system:scheduled_task_fire": [
+   [
+    "2.1.71",
+    null
+   ]
+  ],
+  "system:session_metadata": [
+   [
+    "2.1.191",
+    "2.1.211"
+   ],
+   [
+    "2.1.282",
+    null
+   ]
+  ],
+  "system:session_state_changed": [
+   [
+    "2.1.83",
+    null
+   ]
+  ],
+  "system:session_title_changed": [
+   [
+    "2.1.285",
+    null
+   ]
+  ],
+  "system:session_writes_lost": [
+   [
+    "2.1.317",
+    null
+   ]
+  ],
+  "system:shell_cwd": [
+   [
+    "2.1.327",
+    null
+   ]
+  ],
+  "system:status": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "system:stop_hook_summary": [
+   [
+    "2.0.41",
+    null
+   ]
+  ],
+  "system:task_list_statuses": [
+   [
+    "2.1.328",
+    null
+   ]
+  ],
+  "system:task_notification": [
+   [
+    "2.1.10",
+    null
+   ]
+  ],
+  "system:task_progress": [
+   [
+    "2.0.66",
+    null
+   ]
+  ],
+  "system:task_started": [
+   [
+    "2.1.45",
+    null
+   ]
+  ],
+  "system:task_summary": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "system:task_updated": [
+   [
+    "2.1.101",
+    null
+   ]
+  ],
+  "system:thinking": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "system:thinking_tokens": [
+   [
+    "2.0.22",
+    null
+   ]
+  ],
+  "system:turn_duration": [
+   [
+    "2.0.77",
+    null
+   ]
+  ],
+  "system:turn_handoff_available": [
+   [
+    "2.1.271",
+    null
+   ]
+  ],
+  "system:turn_preempted": [
+   [
+    "2.1.271",
+    null
+   ]
+  ],
+  "system:ui_focus": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "system:ui_invalidate": [
+   [
+    "2.1.285",
+    null
+   ]
+  ],
+  "system:ui_log": [
+   [
+    "2.1.285",
+    null
+   ]
+  ],
+  "system:ui_notify": [
+   [
+    "2.1.321",
+    null
+   ]
+  ],
+  "system:ui_notify_cancel": [
+   [
+    "2.1.321",
+    null
+   ]
+  ],
+  "system:ui_panes": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "system:ui_placed": [
+   [
+    "2.1.314",
+    null
+   ]
+  ],
+  "system:ui_scroll": [
+   [
+    "2.1.281",
+    null
+   ]
+  ],
+  "system:ui_status": [
+   [
+    "2.1.285",
+    null
+   ]
+  ],
+  "system:ui_toast": [
+   [
+    "2.1.285",
+    null
+   ]
+  ],
+  "system:upgrade_relay_marker": [
+   [
+    "2.1.259",
+    null
+   ]
+  ],
+  "system:vcs_state_changed": [
+   [
+    "2.1.216",
+    null
+   ]
+  ],
+  "system:worker_shutting_down": [
+   [
+    "2.1.178",
+    null
+   ]
+  ],
+  "tag:agent-message": [
+   [
+    "2.1.178",
+    null
+   ]
+  ],
+  "tag:agent_count": [
+   [
+    "1.0.57",
+    "1.0.58"
+   ],
+   [
+    "2.1.72",
+    null
+   ]
+  ],
+  "tag:agents_done": [
+   [
+    "2.1.198",
+    null
+   ]
+  ],
+  "tag:agents_empty_result": [
+   [
+    "2.1.198",
+    null
+   ]
+  ],
+  "tag:agents_error": [
+   [
+    "2.1.198",
+    null
+   ]
+  ],
+  "tag:agents_skipped": [
+   [
+    "2.1.198",
+    null
+   ]
+  ],
+  "tag:amd-dependency": [
+   [
+    "2.1.323",
+    null
+   ]
+  ],
+  "tag:amd-module": [
+   [
+    "2.1.323",
+    null
+   ]
+  ],
+  "tag:artifact-content-authored-by-others": [
+   [
+    "2.1.269",
+    null
+   ]
+  ],
+  "tag:artifact-file-content": [
+   [
+    "2.1.260",
+    null
+   ]
+  ],
+  "tag:artifact-type-instructions": [
+   [
+    "2.1.242",
+    null
+   ]
+  ],
+  "tag:artifact-view-context": [
+   [
+    "2.1.327",
+    null
+   ]
+  ],
+  "tag:available_skills": [
+   [
+    "2.0.20",
+    "2.0.76"
+   ]
+  ],
+  "tag:ax-summary": [
+   [
+    "2.1.242",
+    null
+   ]
+  ],
+  "tag:bash-exit-code": [
+   [
+    "2.1.122",
+    null
+   ]
+  ],
+  "tag:bash-input": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:bash-stderr": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:bash-stdout": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:body_structure": [
+   [
+    "2.1.74",
+    null
+   ]
+  ],
+  "tag:cc-memory": [
+   [
+    "2.1.205",
+    null
+   ]
+  ],
+  "tag:cc_automode": [
+   [
+    "2.1.246",
+    null
+   ]
+  ],
+  "tag:cc_automode_permissions": [
+   [
+    "2.1.219",
+    null
+   ]
+  ],
+  "tag:cc_automode_session_rules": [
+   [
+    "2.1.219",
+    null
+   ]
+  ],
+  "tag:cell_type": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:channel": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:ci-monitor-event": [
+   [
+    "2.1.345",
+    null
+   ]
+  ],
+  "tag:claude_last_answer": [
+   [
+    "2.1.328",
+    null
+   ]
+  ],
+  "tag:claude_md": [
+   [
+    "1.0.58",
+    null
+   ]
+  ],
+  "tag:claudeai_review_comments": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:column": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:command-args": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:command-message": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:command-name": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:commit_analysis": [
+   [
+    "0.2.9",
+    "2.1.85"
+   ],
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tag:connected_office_files": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:coordinator-relay": [
+   [
+    "2.1.186",
+    "2.1.197"
+   ],
+   [
+    "2.1.239",
+    null
+   ]
+  ],
+  "tag:coordinator-task": [
+   [
+    "2.1.218",
+    null
+   ]
+  ],
+  "tag:cowritten-artifact-html": [
+   [
+    "2.1.207",
+    null
+   ]
+  ],
+  "tag:cross-session-message": [
+   [
+    "2.1.119",
+    null
+   ]
+  ],
+  "tag:cu_window_hints": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:current_skill_md": [
+   [
+    "2.1.287",
+    null
+   ]
+  ],
+  "tag:custom_instructions": [
+   [
+    "1.0.20",
+    "2.0.5"
+   ],
+   [
+    "2.0.17",
+    "2.0.29"
+   ],
+   [
+    "2.0.42",
+    "2.0.58"
+   ],
+   [
+    "2.1.6",
+    "2.1.6"
+   ],
+   [
+    "2.1.9",
+    "2.1.62"
+   ],
+   [
+    "2.1.84",
+    "2.1.109"
+   ],
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tag:dc-import": [
+   [
+    "2.1.229",
+    "2.1.250"
+   ]
+  ],
+  "tag:diagnostics": [
+   [
+    "0.2.76",
+    null
+   ]
+  ],
+  "tag:duration_ms": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:earlier_comments": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:earlier_message": [
+   [
+    "2.1.328",
+    null
+   ]
+  ],
+  "tag:event": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:exit_code": [
+   [
+    "1.0.64",
+    "2.1.47"
+   ],
+   [
+    "2.1.51",
+    null
+   ]
+  ],
+  "tag:fabled-glacier-event": [
+   [
+    "2.1.345",
+    null
+   ]
+  ],
+  "tag:failures": [
+   [
+    "2.0.12",
+    null
+   ]
+  ],
+  "tag:fetched-web-content": [
+   [
+    "2.1.232",
+    null
+   ]
+  ],
+  "tag:file_content": [
+   [
+    "1.0.111",
+    "1.0.115"
+   ],
+   [
+    "2.1.47",
+    null
+   ]
+  ],
+  "tag:file_path": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:file_uuid": [
+   [
+    "2.1.69",
+    null
+   ]
+  ],
+  "tag:fork-boilerplate": [
+   [
+    "2.1.86",
+    null
+   ]
+  ],
+  "tag:fork-source": [
+   [
+    "2.1.224",
+    null
+   ]
+  ],
+  "tag:forked-skill-launch": [
+   [
+    "2.1.218",
+    null
+   ]
+  ],
+  "tag:forwarded_turn": [
+   [
+    "2.1.260",
+    null
+   ]
+  ],
+  "tag:forwarded_user_turns": [
+   [
+    "2.1.260",
+    null
+   ]
+  ],
+  "tag:function_analysis": [
+   [
+    "0.2.9",
+    "2.1.85"
+   ],
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tag:guidance-loaded": [
+   [
+    "2.1.218",
+    null
+   ]
+  ],
+  "tag:how_to_use": [
+   [
+    "2.1.69",
+    null
+   ]
+  ],
+  "tag:ide_opened_file": [
+   [
+    "1.0.58",
+    null
+   ]
+  ],
+  "tag:ide_selection": [
+   [
+    "1.0.58",
+    null
+   ]
+  ],
+  "tag:inPlace": [
+   [
+    "2.1.202",
+    null
+   ]
+  ],
+  "tag:installed-apps": [
+   [
+    "2.1.242",
+    null
+   ]
+  ],
+  "tag:interrupted-output": [
+   [
+    "2.1.195",
+    null
+   ]
+  ],
+  "tag:invoke_with": [
+   [
+    "2.1.287",
+    null
+   ]
+  ],
+  "tag:known_bugs": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:launch-selected-element": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:local-command-caveat": [
+   [
+    "2.0.77",
+    null
+   ]
+  ],
+  "tag:local-command-std": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:local-command-stderr": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:local-command-stdout": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:mcp-polling-update": [
+   [
+    "2.1.53",
+    "2.1.58"
+   ],
+   [
+    "2.1.80",
+    null
+   ]
+  ],
+  "tag:mcp-resource": [
+   [
+    "1.0.19",
+    "1.0.113"
+   ],
+   [
+    "1.0.128",
+    "2.1.9"
+   ],
+   [
+    "2.1.16",
+    null
+   ]
+  ],
+  "tag:mcp-resource-update": [
+   [
+    "2.1.53",
+    "2.1.58"
+   ],
+   [
+    "2.1.80",
+    null
+   ]
+  ],
+  "tag:mcp-server-note": [
+   [
+    "2.1.285",
+    null
+   ]
+  ],
+  "tag:memory_listing": [
+   [
+    "2.1.324",
+    null
+   ]
+  ],
+  "tag:memory_listing_additions": [
+   [
+    "2.1.324",
+    null
+   ]
+  ],
+  "tag:memory_updates": [
+   [
+    "2.1.251",
+    null
+   ]
+  ],
+  "tag:message-files-missing": [
+   [
+    "2.1.286",
+    null
+   ]
+  ],
+  "tag:message-files-moved": [
+   [
+    "2.1.314",
+    null
+   ]
+  ],
+  "tag:mobile-simulator-selected-element": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:new-diagnostics": [
+   [
+    "0.2.123",
+    "1.0.113"
+   ],
+   [
+    "1.0.128",
+    "2.1.9"
+   ],
+   [
+    "2.1.16",
+    null
+   ]
+  ],
+  "tag:non-user-message": [
+   [
+    "2.1.292",
+    null
+   ]
+  ],
+  "tag:note": [
+   [
+    "2.0.71",
+    null
+   ]
+  ],
+  "tag:output": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:output-file": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:partial-response": [
+   [
+    "2.1.160",
+    "2.1.179"
+   ],
+   [
+    "2.1.202",
+    null
+   ]
+  ],
+  "tag:pasted_content": [
+   [
+    "2.1.274",
+    null
+   ]
+  ],
+  "tag:persisted-output": [
+   [
+    "2.0.52",
+    null
+   ]
+  ],
+  "tag:post-tool-use-hook": [
+   [
+    "1.0.65",
+    "2.0.15"
+   ],
+   [
+    "2.1.292",
+    null
+   ]
+  ],
+  "tag:pr_analysis": [
+   [
+    "0.2.9",
+    "2.1.85"
+   ],
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tag:preview-annotation-context": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:previous-body": [
+   [
+    "2.1.265",
+    null
+   ]
+  ],
+  "tag:previous-conversation": [
+   [
+    "2.1.283",
+    null
+   ]
+  ],
+  "tag:project_folders": [
+   [
+    "2.1.339",
+    "2.1.339"
+   ]
+  ],
+  "tag:reason": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:recovery": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tag:remote-control-device-report": [
+   [
+    "2.1.318",
+    null
+   ]
+  ],
+  "tag:remote-review": [
+   [
+    "2.1.81",
+    null
+   ]
+  ],
+  "tag:remote-review-progress": [
+   [
+    "2.1.83",
+    null
+   ]
+  ],
+  "tag:repl-output": [
+   [
+    "2.1.318",
+    null
+   ]
+  ],
+  "tag:reply-to": [
+   [
+    "0.2.9",
+    "2.1.107"
+   ],
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tag:responsive-mode": [
+   [
+    "2.1.280",
+    null
+   ]
+  ],
+  "tag:result": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:retrieval_status": [
+   [
+    "2.0.65",
+    "2.1.276"
+   ]
+  ],
+  "tag:review_comment": [
+   [
+    "0.2.101",
+    null
+   ]
+  ],
+  "tag:routine-fire-payload": [
+   [
+    "2.1.227",
+    "2.1.268"
+   ],
+   [
+    "2.1.339",
+    null
+   ]
+  ],
+  "tag:routine_summary": [
+   [
+    "2.1.162",
+    null
+   ]
+  ],
+  "tag:sandbox_violations": [
+   [
+    "1.0.122",
+    null
+   ]
+  ],
+  "tag:sc-helmet": [
+   [
+    "2.1.229",
+    "2.1.250"
+   ]
+  ],
+  "tag:scheduled-task": [
+   [
+    "2.1.116",
+    null
+   ]
+  ],
+  "tag:session-context": [
+   [
+    "2.1.224",
+    null
+   ]
+  ],
+  "tag:side-sessions-event": [
+   [
+    "2.1.345",
+    null
+   ]
+  ],
+  "tag:skill-format": [
+   [
+    "2.1.3",
+    null
+   ]
+  ],
+  "tag:slack-messages": [
+   [
+    "2.1.237",
+    null
+   ]
+  ],
+  "tag:slack_context": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:starting_now": [
+   [
+    "2.1.328",
+    null
+   ]
+  ],
+  "tag:status": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:subagent_hand_back": [
+   [
+    "2.1.221",
+    null
+   ]
+  ],
+  "tag:subagent_tokens": [
+   [
+    "2.1.154",
+    null
+   ]
+  ],
+  "tag:summary": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:sync_sources": [
+   [
+    "2.1.176",
+    null
+   ]
+  ],
+  "tag:system-note": [
+   [
+    "2.1.288",
+    null
+   ]
+  ],
+  "tag:system-reminder": [
+   [
+    "0.2.106",
+    null
+   ]
+  ],
+  "tag:task-id": [
+   [
+    "2.0.66",
+    null
+   ]
+  ],
+  "tag:task-notification": [
+   [
+    "2.0.66",
+    null
+   ]
+  ],
+  "tag:task-type": [
+   [
+    "2.0.66",
+    "2.1.76"
+   ],
+   [
+    "2.1.81",
+    null
+   ]
+  ],
+  "tag:task_id": [
+   [
+    "2.0.65",
+    null
+   ]
+  ],
+  "tag:teammate-message": [
+   [
+    "2.0.59",
+    "2.0.73"
+   ],
+   [
+    "2.1.16",
+    null
+   ]
+  ],
+  "tag:terminal-selection": [
+   [
+    "2.1.337",
+    null
+   ]
+  ],
+  "tag:tick": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:tool-call": [
+   [
+    "2.1.51",
+    null
+   ]
+  ],
+  "tag:tool-result": [
+   [
+    "2.0.52",
+    null
+   ]
+  ],
+  "tag:tool-use-id": [
+   [
+    "2.1.47",
+    null
+   ]
+  ],
+  "tag:tool_use_error": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:tool_uses": [
+   [
+    "2.1.20",
+    null
+   ]
+  ],
+  "tag:tools-used-before-summary": [
+   [
+    "2.1.304",
+    null
+   ]
+  ],
+  "tag:total_tokens": [
+   [
+    "2.1.3",
+    "2.1.7"
+   ],
+   [
+    "2.1.20",
+    "2.1.26"
+   ],
+   [
+    "2.1.30",
+    null
+   ]
+  ],
+  "tag:truncated-output": [
+   [
+    "2.1.275",
+    null
+   ]
+  ],
+  "tag:ultraplan": [
+   [
+    "2.1.64",
+    "2.1.64"
+   ],
+   [
+    "2.1.69",
+    "2.1.80"
+   ],
+   [
+    "2.1.83",
+    null
+   ]
+  ],
+  "tag:untrusted_repo_pr_template": [
+   [
+    "2.1.205",
+    null
+   ]
+  ],
+  "tag:uploaded_files": [
+   [
+    "2.1.321",
+    null
+   ]
+  ],
+  "tag:usage": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tag:user-instruction": [
+   [
+    "2.1.341",
+    null
+   ]
+  ],
+  "tag:user-memory-input": [
+   [
+    "0.2.54",
+    null
+   ]
+  ],
+  "tag:user-message": [
+   [
+    "1.0.86",
+    null
+   ]
+  ],
+  "tag:user-prompt-submit-hook": [
+   [
+    "1.0.53",
+    "2.1.97"
+   ],
+   [
+    "2.1.101",
+    null
+   ]
+  ],
+  "tag:user_allow_rules_to_replace": [
+   [
+    "2.1.71",
+    null
+   ]
+  ],
+  "tag:user_claude_md": [
+   [
+    "2.1.80",
+    null
+   ]
+  ],
+  "tag:user_environment_to_replace": [
+   [
+    "2.1.71",
+    null
+   ]
+  ],
+  "tag:user_hard_deny_rules_to_replace": [
+   [
+    "2.1.136",
+    null
+   ]
+  ],
+  "tag:user_memory_snapshot": [
+   [
+    "2.1.324",
+    null
+   ]
+  ],
+  "tag:user_role": [
+   [
+    "0.2.39",
+    "2.1.58"
+   ],
+   [
+    "2.1.69",
+    null
+   ]
+  ],
+  "tag:user_soft_deny_rules_to_replace": [
+   [
+    "2.1.136",
+    null
+   ]
+  ],
+  "tag:voice-call-talk": [
+   [
+    "2.1.319",
+    null
+   ]
+  ],
+  "tag:wake": [
+   [
+    "2.1.89",
+    null
+   ]
+  ],
+  "tag:webhook-payload": [
+   [
+    "2.1.295",
+    null
+   ]
+  ],
+  "tag:when_to_save": [
+   [
+    "2.1.69",
+    null
+   ]
+  ],
+  "tag:widget_context_hint": [
+   [
+    "2.1.317",
+    null
+   ]
+  ],
+  "tag:worktree": [
+   [
+    "0.2.60",
+    "0.2.115"
+   ],
+   [
+    "1.0.4",
+    null
+   ]
+  ],
+  "tag:worktreeBranch": [
+   [
+    "2.1.38",
+    null
+   ]
+  ],
+  "tag:worktreePath": [
+   [
+    "2.0.70",
+    "2.0.73"
+   ],
+   [
+    "2.1.16",
+    null
+   ]
+  ],
+  "tag:x-dc": [
+   [
+    "2.1.229",
+    "2.1.250"
+   ]
+  ],
+  "tag:x-icon": [
+   [
+    "0.2.32",
+    "0.2.109"
+   ],
+   [
+    "1.0.4",
+    "2.0.36"
+   ],
+   [
+    "2.0.50",
+    "2.1.69"
+   ],
+   [
+    "2.1.72",
+    "2.1.74"
+   ],
+   [
+    "2.1.163",
+    null
+   ]
+  ],
+  "tag:x-import": [
+   [
+    "2.1.229",
+    "2.1.250"
+   ]
+  ],
+  "task-status:completed": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "task-status:failed": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "task-status:killed": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "task-status:paused": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "task-status:pending": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "task-status:running": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "task-status:stopped": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tool:Agent": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tool:AgentOutput": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tool:Artifact": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tool:ArtifactComments": [
+   [
+    "2.1.257",
+    null
+   ]
+  ],
+  "tool:ArtifactData": [
+   [
+    "2.1.257",
+    null
+   ]
+  ],
+  "tool:AskUserQuestion": [
+   [
+    "2.0.15",
+    "2.0.27"
+   ],
+   [
+    "2.0.33",
+    "2.0.65"
+   ],
+   [
+    "2.0.77",
+    "2.1.2"
+   ],
+   [
+    "2.1.16",
+    "2.1.73"
+   ],
+   [
+    "2.1.75",
+    "2.1.85"
+   ],
+   [
+    "2.1.97",
+    "2.1.104"
+   ],
+   [
+    "2.1.110",
+    null
+   ]
+  ],
+  "tool:Bash": [
+   [
+    "0.2.9",
+    "0.2.57"
+   ],
+   [
+    "0.2.83",
+    "0.2.86"
+   ],
+   [
+    "0.2.101",
+    null
+   ]
+  ],
+  "tool:BashOutput": [
+   [
+    "1.0.60",
+    "2.0.64"
+   ],
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tool:ClaudeDesign": [
+   [
+    "2.1.199",
+    null
+   ]
+  ],
+  "tool:Config": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tool:CronCreate": [
+   [
+    "2.1.71",
+    null
+   ]
+  ],
+  "tool:CronDelete": [
+   [
+    "2.1.71",
+    null
+   ]
+  ],
+  "tool:CronList": [
+   [
+    "2.1.71",
+    null
+   ]
+  ],
+  "tool:Edit": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tool:EnterPlanMode": [
+   [
+    "2.0.43",
+    "2.0.49"
+   ],
+   [
+    "2.0.51",
+    "2.0.73"
+   ],
+   [
+    "2.0.77",
+    "2.1.2"
+   ],
+   [
+    "2.1.6",
+    "2.1.9"
+   ],
+   [
+    "2.1.23",
+    "2.1.73"
+   ],
+   [
+    "2.1.75",
+    "2.1.85"
+   ],
+   [
+    "2.1.97",
+    "2.1.104"
+   ],
+   [
+    "2.1.110",
+    null
+   ]
+  ],
+  "tool:EnterWorktree": [
+   [
+    "2.1.40",
+    null
+   ]
+  ],
+  "tool:ExitPlanMode": [
+   [
+    "1.0.57",
+    "1.0.84"
+   ],
+   [
+    "1.0.128",
+    "2.0.1"
+   ],
+   [
+    "2.0.5",
+    "2.0.5"
+   ],
+   [
+    "2.0.10",
+    "2.1.2"
+   ],
+   [
+    "2.1.6",
+    null
+   ]
+  ],
+  "tool:ExitWorktree": [
+   [
+    "2.1.72",
+    null
+   ]
+  ],
+  "tool:Glob": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tool:Grep": [
+   [
+    "0.2.83",
+    "1.0.90"
+   ],
+   [
+    "1.0.128",
+    null
+   ]
+  ],
+  "tool:KillShell": [
+   [
+    "1.0.60",
+    "1.0.67"
+   ],
+   [
+    "1.0.113",
+    "2.1.47"
+   ],
+   [
+    "2.1.51",
+    null
+   ]
+  ],
+  "tool:ListAgents": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tool:ListMcpResourcesTool": [
+   [
+    "1.0.22",
+    "2.1.30"
+   ],
+   [
+    "2.1.41",
+    "2.1.68"
+   ],
+   [
+    "2.1.79",
+    "2.1.83"
+   ],
+   [
+    "2.1.86",
+    null
+   ]
+  ],
+  "tool:Monitor": [
+   [
+    "2.1.98",
+    null
+   ]
+  ],
+  "tool:MultiEdit": [
+   [
+    "0.2.101",
+    "1.0.128"
+   ],
+   [
+    "2.1.51",
+    null
+   ]
+  ],
+  "tool:NotebookEdit": [
+   [
+    "0.2.83",
+    "1.0.23"
+   ],
+   [
+    "1.0.25",
+    null
+   ]
+  ],
+  "tool:OfferChromeSetup": [
+   [
+    "2.1.290",
+    null
+   ]
+  ],
+  "tool:Projects": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tool:ProposeGoal": [
+   [
+    "2.1.227",
+    null
+   ]
+  ],
+  "tool:ProposeSkills": [
+   [
+    "2.1.212",
+    "2.1.337"
+   ]
+  ],
+  "tool:PushNotification": [
+   [
+    "2.1.110",
+    null
+   ]
+  ],
+  "tool:REPL": [
+   [
+    "2.1.14",
+    null
+   ]
+  ],
+  "tool:Read": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "tool:ReadMcpResourceDirTool": [
+   [
+    "2.1.186",
+    null
+   ]
+  ],
+  "tool:ReadMcpResourceTool": [
+   [
+    "1.0.22",
+    null
+   ]
+  ],
+  "tool:ReadNotifications": [
+   [
+    "2.1.229",
+    null
+   ]
+  ],
+  "tool:RefreshMcpTools": [
+   [
+    "2.1.211",
+    null
+   ]
+  ],
+  "tool:RemoteTrigger": [
+   [
+    "2.1.81",
+    null
+   ]
+  ],
+  "tool:ReportFindings": [
+   [
+    "2.1.196",
+    "2.1.341"
+   ]
+  ],
+  "tool:ScheduleWakeup": [
+   [
+    "2.1.101",
+    "2.1.109"
+   ],
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tool:SendFeedback": [
+   [
+    "2.1.212",
+    null
+   ]
+  ],
+  "tool:SendMessage": [
+   [
+    "2.1.20",
+    null
+   ]
+  ],
+  "tool:SendUserFile": [
+   [
+    "2.1.142",
+    null
+   ]
+  ],
+  "tool:ShowOnboardingRolePicker": [
+   [
+    "2.1.172",
+    null
+   ]
+  ],
+  "tool:Skill": [
+   [
+    "2.0.9",
+    null
+   ]
+  ],
+  "tool:StructuredOutput": [
+   [
+    "2.0.46",
+    "2.0.49"
+   ],
+   [
+    "2.0.63",
+    "2.0.67"
+   ],
+   [
+    "2.0.77",
+    "2.1.85"
+   ],
+   [
+    "2.1.101",
+    null
+   ]
+  ],
+  "tool:SubagentHandback": [
+   [
+    "2.1.267",
+    null
+   ]
+  ],
+  "tool:TaskCreate": [
+   [
+    "2.0.70",
+    "2.0.76"
+   ],
+   [
+    "2.1.16",
+    null
+   ]
+  ],
+  "tool:TaskGet": [
+   [
+    "2.0.70",
+    "2.0.76"
+   ],
+   [
+    "2.1.16",
+    null
+   ]
+  ],
+  "tool:TaskList": [
+   [
+    "2.0.60",
+    "2.1.2"
+   ],
+   [
+    "2.1.16",
+    null
+   ]
+  ],
+  "tool:TaskOutput": [
+   [
+    "2.0.65",
+    "2.1.63"
+   ],
+   [
+    "2.1.66",
+    "2.1.68"
+   ],
+   [
+    "2.1.73",
+    "2.1.78"
+   ],
+   [
+    "2.1.84",
+    null
+   ]
+  ],
+  "tool:TaskStop": [
+   [
+    "2.1.19",
+    "2.1.63"
+   ],
+   [
+    "2.1.66",
+    "2.1.68"
+   ],
+   [
+    "2.1.73",
+    "2.1.78"
+   ],
+   [
+    "2.1.84",
+    null
+   ]
+  ],
+  "tool:TaskUpdate": [
+   [
+    "2.0.60",
+    "2.1.2"
+   ],
+   [
+    "2.1.16",
+    null
+   ]
+  ],
+  "tool:TodoWrite": [
+   [
+    "0.2.83",
+    null
+   ]
+  ],
+  "tool:ToolSearch": [
+   [
+    "2.1.14",
+    null
+   ]
+  ],
+  "tool:WebFetch": [
+   [
+    "0.2.83",
+    null
+   ]
+  ],
+  "tool:WebSearch": [
+   [
+    "0.2.83",
+    "0.2.99"
+   ],
+   [
+    "0.2.104",
+    null
+   ]
+  ],
+  "tool:Workflow": [
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "tool:Write": [
+   [
+    "0.2.9",
+    "1.0.23"
+   ],
+   [
+    "1.0.25",
+    null
+   ]
+  ],
+  "tool:bash": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "turn-origin:auto_continuation": [
+   [
+    "2.1.277",
+    null
+   ]
+  ],
+  "turn-origin:host_synthetic": [
+   [
+    "2.1.277",
+    null
+   ]
+  ],
+  "turn-origin:human": [
+   [
+    "0.2.123",
+    null
+   ]
+  ],
+  "turn-origin:peer": [
+   [
+    "0.2.76",
+    null
+   ]
+  ],
+  "turn-origin:scheduled": [
+   [
+    "0.2.9",
+    "2.1.71"
+   ],
+   [
+    "2.1.113",
+    null
+   ]
+  ],
+  "turn-origin:sdk": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "turn-origin:system": [
+   [
+    "0.2.9",
+    null
+   ]
+  ],
+  "turn-origin:task_notification": [
+   [
+    "2.1.10",
+    null
+   ]
+  ]
+ }
+}

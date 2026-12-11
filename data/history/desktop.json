@@ -1,0 +1,3083 @@
+{
+ "complete": false,
+ "versions": [
+  {
+   "version": "18.19841.1",
+   "released": "2026-12-02"
+  },
+  {
+   "version": "18.35363.2",
+   "released": "2026-12-09"
+  },
+  {
+   "version": "18.57950.1",
+   "released": "2026-12-09"
+  },
+  {
+   "version": "19.9903.0",
+   "released": "2026-12-10"
+  }
+ ],
+ "items": {
+  "init:additionalDirectories": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "init:agentProgressSummaries": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:agentSdkVersion": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "init:agents": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:appendSubagentSystemPrompt": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:appendSystemPrompt": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:askWhenAutoModeCannotCheck": [
+   [
+    "19.9903.0",
+    null
+   ]
+  ],
+  "init:codeRunningMcpTools": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:disallowedTools": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:excludeDynamicSections": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:forwardNestedSubagentToolCalls": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:forwardSubagentText": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:hooks": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:jsonSchema": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:keepsBypassHeld": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:managedSettings": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:mcpServers": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:offersBypassSwitchBack": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:perTaskStopAffordance": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:planModeInstructions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:plugins": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:promptSuggestions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:rapidFollowupPreempt": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:sdkMcpServerConfigs": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:sdkMcpServerManifests": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:sdkMcpServers": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:settings": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:skills": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:supportedDialogKinds": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:systemPrompt": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:systemPromptSnapshot": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:title": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:toolAliases": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:trigger": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:webSearchIsolationExemptMcpServers": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "init:workspaceTrust": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:agent-message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:agents_error": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:amd-dependency": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:amd-module": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:antArtifact": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:application_details": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:artifact-content-authored-by-others": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:artifact-file-content": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:artifact-start-context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:artifact-type-instructions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:artifact-view-context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:aside_instructions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:available_skills": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:ax-summary": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:bash-exit-code": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:bash-input": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:bash-stderr": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:bash-stdout": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:body_structure": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:browser_surfaces": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:cc-memory": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:cc_automode": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:cell_type": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:channel": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:channel_activity": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:ci-monitor-event": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:claude_behavior": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:claude_restart_nudge": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:claudeai_review_comments": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:cloud-session-mentions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:code-stats": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:column": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:command-args": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:command-message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:command-name": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:comment-anchor-context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:connected_office_files": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:coordinator-relay": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:cowritten-artifact-html": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:credential_autofill": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:cross-session-message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:ctx_window": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:cu_window_hints": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:custom_instructions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:dc-import": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:diagnostics": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:duration_ms": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:earlier_message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:element_description": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:element_selector": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:element_text": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:event": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:exit_code": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:fabled-glacier-event": [
+   [
+    "18.35363.2",
+    null
+   ]
+  ],
+  "tag:failures": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:fetched-web-content": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:file_content": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:file_path": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:file_uuid": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:fork-boilerplate": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:forked-skill-launch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:github-webhook-activity": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:github_issue": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:how_to_use": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:inPlace": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:installed-apps": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:invoke_with": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:knowledge_source": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:launch-selected-element": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:local-command-caveat": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:local-command-std": [
+   [
+    "18.19841.1",
+    "18.35363.2"
+   ]
+  ],
+  "tag:local-command-stderr": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:local-command-stdout": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:mcp-polling-update": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:mcp-resource-update": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:medical_guidance": [
+   [
+    "18.35363.2",
+    null
+   ]
+  ],
+  "tag:memory_listing": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:mobile-simulator-selected-element": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:new-body": [
+   [
+    "19.9903.0",
+    null
+   ]
+  ],
+  "tag:new_lines": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:no-element": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:note": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:output": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:output-file": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:owner_message_attachments": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:page_question": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:pasted_content": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:path_as_json_string": [
+   [
+    "19.9903.0",
+    null
+   ]
+  ],
+  "tag:persisted-output": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:piped_input": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:pr-created": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:preview-annotation-context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:previous-body": [
+   [
+    "19.9903.0",
+    null
+   ]
+  ],
+  "tag:project-activity": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:project_folders": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:project_instructions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:project_links": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:reason": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:recent-project-folders": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:recovery": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:remote-control-device-report": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:remote-review": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:remote-review-progress": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:repl-output": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:request_evaluation_checklist": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:result": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:review-bug": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:review_comment": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:review_group": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:routine-fire-payload": [
+   [
+    "18.35363.2",
+    null
+   ]
+  ],
+  "tag:routine_summary": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:run-summary": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:sc-helmet": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:scheduled-task": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:scratch_directory_path": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:search_tree": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:selected-inside": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:selected_text": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:session-context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:session-mentions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:side-sessions-event": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:side_chat_history": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:simulator_tools": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:slack-messages": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:slack_context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:standing_owner_message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:status": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:subagent_tokens": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:summary": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:surrounding_context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:survey_results": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:survey_results_edit": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:sync_sources": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:system-note": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:system-reminder": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:task-id": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:task-notification": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:task-type": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:task_id": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:teammate-message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:terminal-selection": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:thread_activity": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:tick": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:tool-call": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:tool-result": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:tool-use-id": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:tool_result_safety": [
+   [
+    "19.9903.0",
+    null
+   ]
+  ],
+  "tag:tool_use_error": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:tool_uses": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:tools-used-before-summary": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:total_tokens": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:turn_so_far": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:untrusted_submission": [
+   [
+    "18.19841.1",
+    "18.35363.2"
+   ]
+  ],
+  "tag:uploaded_files": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:usage": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:user-instruction": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:user-memory-input": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:user-message": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:user-prompt-submit-hook": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:user-selected-folders": [
+   [
+    "18.19841.1",
+    "18.19841.1"
+   ]
+  ],
+  "tag:user_allow_rules_to_replace": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:user_environment_to_replace": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:user_hard_deny_rules_to_replace": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:user_preferences": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:user_role": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:user_soft_deny_rules_to_replace": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:wake": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:watch-record-demonstration": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:when_to_save": [
+   [
+    "18.57950.1",
+    null
+   ]
+  ],
+  "tag:when_to_verify": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:widget_context_hint": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:worktree": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:worktreeBranch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:worktreePath": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:x-connector": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:x-dc": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:x-embed": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:x-icon": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:x-import": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tag:x-shape": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__browser_batch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__browser_repl": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__computer": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__file_upload": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__find": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__form_input": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__get_page_text": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__javascript_tool": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__navigate": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_click": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_console_logs": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_eval": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_fill": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_inspect": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_list": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_logs": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_network": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_resize": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_screenshot": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_snapshot": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_start": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__preview_stop": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__read_console_messages": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__read_network_requests": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__read_page": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__request_access": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__resize_window": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__tabs_close": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__tabs_context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__tabs_create": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Browser__tabs_select": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Code_Android_Emulator__control": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Code_Android_Emulator__devices": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Code_Android_Emulator__setup": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Code_iOS_Simulator__control": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Preview__preview_start": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__Claude_Preview__tabs_create": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_connectors__reconnect_session_connector": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_connectors__session_connectors_status": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_connectors__set_session_connector_enabled": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_directory__change_directory": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_directory__propose_branch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_directory__request_directory": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_host__clean_up_worktrees": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_host__discard_kept_worktree": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_host__get_storage_usage": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_host__open_in_editor": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_host__request_keep_awake": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_host__reveal_path": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_host__sync_with_base_branch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_pr__bind_pr": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_pr__get_status": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_pr__set_auto_merge": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_pr__set_monitor": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_pr__unbind_pr": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session__dismiss_task": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session__hand_off_to_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session__list_start_targets": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session__mark_chapter": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session__move_to_cloud": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session__read_widget_context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session__spawn_task": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session__start_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__archive_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__clear_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__delete_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__detach_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__export_transcript": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__get_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__get_usage": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__list_events": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__list_sessions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__read_cloud_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__search_session_transcripts": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__send_message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__set_remote_control": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__set_session_effort": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__set_session_fast_mode": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__set_session_model": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__set_session_output_style": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__set_session_permission_mode": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__set_session_title": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__stop_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_session_mgmt__unarchive_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_settings__get_settings": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_settings__set_setting": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__create_group": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__create_section": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__delete_group": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__delete_section": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__list_groups": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__list_sections": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__mark_completed": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__move_sessions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__rename_group": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__rename_section": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__set_pinned": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__set_unread": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_sidebar__set_view": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_turn__update_plan": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_turn__wrap_up": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_view__close_pane": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_view__get_layout": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_view__set_transcript_view": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_view__show_pane": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_window__close_split": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_window__get_window_layout": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_window__open_session_in": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__ccd_window__set_sidebar_collapsed": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-artifacts__delete_artifact": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-code-remote__create_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-device__get_clicked_app": [
+   [
+    "18.19841.1",
+    "18.19841.1"
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__browser_batch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__browser_row": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__computer": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__file_upload": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__find": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__form_input": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__get_page_text": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__gif_creator": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__javascript_tool": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__list_connected_browsers": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__navigate": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__read_console_messages": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__read_network_requests": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__read_page": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__resize_window": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__select_browser": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__shortcuts_execute": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__shortcuts_list": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__switch_browser": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__tabs_close_mcp": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__tabs_context_mcp": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__tabs_create_mcp": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-in-chrome__upload_image": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude_ai__us_election_info": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_ax_find": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_batch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_bring_to_current_space": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_click": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_drag": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_focus": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_key": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_list_windows": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_menu": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_release": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_screenshot": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_scroll": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_type": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__app_zoom": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__computer": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__computer_batch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__cursor_position": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__double_click": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__hold_key": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__key": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__left_click": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__left_click_drag": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__left_mouse_down": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__left_mouse_up": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__list_apps": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__list_granted_applications": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__middle_click": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__mouse_move": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__open_application": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__read_clipboard": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__release_full_control": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__request_access": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__request_full_control": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__request_teach_access": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__right_click": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__screenshot": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__scroll": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__switch_display": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__teach_batch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__teach_step": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__triple_click": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__type": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__wait": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__write_clipboard": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__computer-use__zoom": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__conversation__reply": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork-onboarding__show_onboarding_role_picker": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__allow_cowork_file_delete": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__create_artifact": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__create_from_type": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__db_get": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__db_list": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__db_write": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__delete_asset": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__describe_type": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__import_files": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__launch_code_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__list_artifacts": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__list_assets": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__list_design_systems": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__list_files": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__list_typed_artifacts": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__list_types": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__mark_task_complete": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__memory_list": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__memory_read": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__present_files": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__propose_skills": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__publish_files": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__read_asset": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__read_comments": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__read_file": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__read_widget_context": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__reply_comment": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__request_cowork_directory": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__resolve_comment": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__save_skill": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__send_user_message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__update_artifact": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__upload_asset": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__cowork__writing_draft_v0": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__elicit__present_options": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__hearthbot__no_reply_needed": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__hearthbot__post_message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__hearthbot__reply": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__hearthbot__start_thread_session": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__hearthbot__switch_model": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__hearthbot__trust_repository": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__hearthbot__update_progress_checklist": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__hearthbot__update_status": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__mcp-registry__list_connectors": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__mcp-registry__search_mcp_registry": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__mcp-registry__suggest_connectors": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__memory__memory_append": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__memory__memory_delete": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__memory__memory_list": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__memory__memory_read": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__memory__memory_str_replace": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__memory__memory_write": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__plugin_claude-science_code__submit": [
+   [
+    "18.19841.1",
+    "18.19841.1"
+   ]
+  ],
+  "tool:mcp__plugin_documents_Documents__doc_create": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__plugin_documents_Documents__doc_edit": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__plugin_documents_Documents__doc_export": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__plugins__list_plugins": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__plugins__search_connectors": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__plugins__search_plugins": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__plugins__suggest_plugin_install": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__computer": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__computer_app_batch": [
+   [
+    "18.19841.1",
+    "18.57950.1"
+   ]
+  ],
+  "tool:mcp__remote-devices__computer_batch": [
+   [
+    "18.19841.1",
+    "18.57950.1"
+   ]
+  ],
+  "tool:mcp__remote-devices__computer_request_access": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__computer_request_full_control": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__create_artifact": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__device_bash": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__device_commit_files": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__device_list_code_sessions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__device_list_dir": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__device_request_delete_permission": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__device_request_folder_access": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__device_send_session_message": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__device_stage_files": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__get_device_info": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__list_artifacts": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__list_devices": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__list_legacy_live_artifacts": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__plugin_claude": [
+   [
+    "18.19841.1",
+    "18.19841.1"
+   ]
+  ],
+  "tool:mcp__remote-devices__project_memory_read": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__project_memory_write": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__remote-devices__update_artifact": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__scheduled-tasks__create_scheduled_task": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__scheduled-tasks__delete_scheduled_task": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__scheduled-tasks__list_scheduled_tasks": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__scheduled-tasks__list_task_runs": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__scheduled-tasks__run_scheduled_task": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__scheduled-tasks__update_scheduled_task": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__secrets__request_secret": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__session_info__list_sessions": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__session_info__read_transcript": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__skills__list_skills": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__skills__suggest_skills": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__slackbot__no_reply_needed": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__slackbot__reply": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__slackbot__update_status": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__teamsbot__no_reply_needed": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__teamsbot__reply": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__terminal__list_terminal_tabs": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__terminal__open_terminal_tab": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__terminal__read_terminal": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__terminal__run_in_terminal": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__terminal__stop_terminal_tab": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__visualize__read_me": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__visualize__show_widget": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__visualize__visualize": [
+   [
+    "18.19841.1",
+    "18.19841.1"
+   ]
+  ],
+  "tool:mcp__webagent__no_reply_needed": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__webagent__reply": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__webagent__update_status": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__workspace__bash": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__workspace__web_fetch": [
+   [
+    "18.19841.1",
+    null
+   ]
+  ]
+ }
+}

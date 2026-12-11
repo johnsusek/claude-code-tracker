@@ -1,0 +1,41 @@
+#!/usr/bin/env -S python3 -I -B
+"""Writes the public JSON files, which the site also loads, from the timelines and the registry."""
+
+import argparse
+import json
+import shutil
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from scanner import catalog, publish, registry, timeline  # noqa: E402
+
+GENERATED = ROOT / "public"
+DIST = ROOT / "dist"
+
+
+def write_json(path, value):
+  path.write_text(json.dumps(value, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def main():
+  parser = argparse.ArgumentParser(description=__doc__)
+  parser.add_argument("command", choices=("generate", "package"), help="generate the JSON into public/, or copy the schemas into the Vite build")
+  arguments = parser.parse_args()
+
+  if arguments.command == "package":
+    shutil.copytree(ROOT / "schema", DIST / "schema", dirs_exist_ok=True)
+    return
+
+  known = registry.read()
+  histories = {product: timeline.read(ROOT / f"data/history/{product}.json") for product in timeline.PRODUCTS}
+  latest = {product: history["versions"][-1] for product, history in histories.items()}
+  GENERATED.mkdir(exist_ok=True)
+  write_json(GENERATED / "items.json", {"latest": latest, "sections": [*catalog.SECTIONS, "Unsorted"], "items": publish.items(histories, known)})
+  write_json(GENERATED / "releases.json", {"latest": latest, "releases": publish.releases(histories, known)})
+
+
+if __name__ == "__main__":
+  main()

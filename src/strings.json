@@ -1,0 +1,82 @@
+{
+  "page": {
+    "title": "Claude Code Tracker",
+    "description": "Every tool, control request, transcript record and XML tag in the Claude Code CLI, desktop app and Agent SDK, with the version that added it."
+  },
+  "site": {
+    "name": "Claude Code Tracker",
+    "unofficial": "Unofficial",
+    "skip": "Skip to content",
+    "github": "GitHub",
+    "navigation": "Pages",
+    "loadError": "Couldn't load the tracker data: {error}"
+  },
+  "nav": {
+    "tracker": "Tracker",
+    "changes": "Changes"
+  },
+  "products": {
+    "cli": "CLI",
+    "desktop": "Desktop",
+    "sdk": "SDK"
+  },
+  "tracker": {
+    "title": "Tracker",
+    "search": "Search",
+    "product": "Product",
+    "all": "All",
+    "noMatches": "No matches.",
+    "addedBefore": "{version} or earlier",
+    "columns": {
+      "item": "Item",
+      "category": "Category",
+      "added": "Version added",
+      "sources": "Ships in"
+    }
+  },
+  "changes": {
+    "title": "Changes",
+    "product": "Product",
+    "version": "Version",
+    "released": "Released {date}",
+    "comparedWith": "Compared with {version}.",
+    "baseline": "The first recorded release, so it lists no changes.",
+    "first": "The first release.",
+    "none": "No items added or removed.",
+    "count": "{count} changes",
+    "added": "Added",
+    "removed": "Removed",
+    "columns": {
+      "change": "Change",
+      "item": "Item",
+      "category": "Category"
+    },
+    "countOne": "1 change"
+  },
+  "footer": {
+    "latest": "Latest scan: CLI {cli}, Desktop {desktop}, SDK {sdk}",
+    "downloads": "Downloads",
+    "items": "items.json",
+    "releases": "releases.json",
+    "schema": "Schemas"
+  },
+  "categoryHelp": {
+    "attachmentTypes": "Context the CLI attaches to a turn, such as file contents, mode changes or reminders.",
+    "builtInTools": "Tools built into the CLI.",
+    "controlRequests": "Requests between the app and the CLI, such as asking permission to run a tool or setting the model.",
+    "denialKinds": "Why a tool call didn't run, such as a rejection or a permission rule.",
+    "hookEvents": "Events the CLI can run hooks on, such as before a tool call or when a session starts.",
+    "initializeFields": "Options the app passes in the CLI's initialize request.",
+    "integrations": "MCP tools of Anthropic services and remote features, such as Claude in Chrome or Slack.",
+    "jsonlRecordTypes": "The type of each line in a session's JSONL transcript.",
+    "lineFields": "Top-level keys on a transcript line.",
+    "mcpTools": "MCP tools the desktop app hosts for the CLI.",
+    "messageTypes": "Top-level message types on the CLI's stream-json output, such as results and rate limit events.",
+    "originKeys": "Keys on a message's origin, which says where the message came from.",
+    "originKinds": "Who sent a message, such as a person, a peer session or a channel.",
+    "systemSubtypes": "Events the CLI reports outside the conversation, such as retries and compaction.",
+    "taskStatuses": "States a background task reports.",
+    "turnOrigins": "What started a turn, such as a person, a schedule or a task notification.",
+    "xmlTags": "Tags that wrap text in a turn, such as command output or reminders."
+  }
+}

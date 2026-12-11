@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://johnsusek.github.io/claude-code-tracker/schema/items.schema.json",
+  "title": "Claude Code Tracker items",
+  "description": "Every item the tracker has found in the Claude Code CLI, desktop app and Agent SDK, current and removed.",
+  "type": "object",
+  "required": ["latest", "sections", "items"],
+  "properties": {
+    "latest": {
+      "description": "The newest scanned release of each product.",
+      "type": "object",
+      "required": ["cli", "desktop", "sdk"],
+      "properties": {
+        "cli": { "$ref": "#/$defs/release" },
+        "desktop": { "$ref": "#/$defs/release" },
+        "sdk": { "$ref": "#/$defs/release" }
+      }
+    },
+    "sections": { "description": "Feature sections in page order.", "type": "array", "items": { "type": "string" } },
+    "items": { "type": "array", "items": { "$ref": "#/$defs/item" } }
+  },
+  "$defs": {
+    "product": { "enum": ["cli", "desktop", "sdk"] },
+    "release": {
+      "type": "object",
+      "required": ["version", "released"],
+      "properties": {
+        "version": { "type": "string" },
+        "released": { "description": "The npm publish date, or the scan date for the desktop app.", "type": "string", "format": "date" }
+      }
+    },
+    "item": {
+      "type": "object",
+      "required": ["id", "kind", "name", "category", "group", "section", "sources", "added", "removed", "ranges"],
+      "properties": {
+        "id": { "description": "Stable identifier, kind:name.", "type": "string", "examples": ["control:can_use_tool", "tag:system-reminder"] },
+        "kind": {
+          "enum": ["tag", "tool", "record", "attachment", "system", "origin", "origin-key", "turn-origin", "denial", "field", "control", "init", "task-status", "message", "hook"]
+        },
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "group": { "type": "string" },
+        "section": { "type": "string" },
+        "direction": { "description": "Which side sends a control request.", "enum": ["toCLI", "toHost"] },
+        "sources": { "description": "Products whose newest release has the item; empty once it is gone from all of them.", "type": "array", "items": { "$ref": "#/$defs/product" } },
+        "added": {
+          "description": "Per product, the first release with the item. exact is false when the item was already in the first release the tracker scanned.",
+          "type": "object",
+          "additionalProperties": false,
+          "patternProperties": {
+            "^(cli|desktop|sdk)$": {
+              "allOf": [{ "$ref": "#/$defs/release" }],
+              "required": ["exact"],
+              "properties": { "exact": { "type": "boolean" } }
+            }
+          }
+        },
+        "removed": {
+          "description": "Per product that no longer has the item, the first release without it.",
+          "type": "object",
+          "additionalProperties": false,
+          "patternProperties": { "^(cli|desktop|sdk)$": { "$ref": "#/$defs/release" } }
+        },
+        "ranges": {
+          "description": "Per product, each run of releases with the item as [first version, last version], the last null while the newest release has it.",
+          "type": "object",
+          "additionalProperties": false,
+          "patternProperties": {
+            "^(cli|desktop|sdk)$": {
+              "type": "array",
+              "items": { "type": "array", "prefixItems": [{ "type": "string" }, { "type": ["string", "null"] }], "minItems": 2, "maxItems": 2 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

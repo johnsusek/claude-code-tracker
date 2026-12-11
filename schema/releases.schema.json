@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://johnsusek.github.io/claude-code-tracker/schema/releases.schema.json",
+  "title": "Claude Code Tracker releases",
+  "description": "Every scanned release of the Claude Code CLI, desktop app and Agent SDK, newest first, with the items each added and removed.",
+  "type": "object",
+  "required": ["latest", "releases"],
+  "properties": {
+    "latest": { "$ref": "items.schema.json#/properties/latest" },
+    "releases": {
+      "type": "object",
+      "required": ["cli", "desktop", "sdk"],
+      "additionalProperties": false,
+      "patternProperties": { "^(cli|desktop|sdk)$": { "type": "array", "items": { "$ref": "#/$defs/release" } } }
+    }
+  },
+  "$defs": {
+    "release": {
+      "type": "object",
+      "required": ["version", "released", "previous", "baseline", "added", "removed"],
+      "properties": {
+        "version": { "type": "string" },
+        "released": { "type": "string", "format": "date" },
+        "previous": { "description": "The release compared against, or null for the first.", "type": ["string", "null"] },
+        "baseline": { "description": "True for the first scanned desktop release, whose added list holds what it already had rather than changes.", "type": "boolean" },
+        "added": { "description": "Item ids new in this release.", "type": "array", "items": { "type": "string" } },
+        "removed": { "description": "Item ids the previous release had and this one lacks.", "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}
