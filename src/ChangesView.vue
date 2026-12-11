@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { formatDate, itemsById, products, releases, type Product } from "./data";
+import { go } from "./route";
 import SortHeading from "./SortHeading.vue";
 import { format, strings } from "./strings";
 import { useTable } from "./useTable";
@@ -19,7 +20,7 @@ let table = useTable(changes, {
 });
 
 function choose(nextProduct: string, nextVersion = "") {
-  window.location.hash = `changes/${nextProduct}${nextVersion ? `/${nextVersion}` : ""}`;
+  go(`changes/${nextProduct}${nextVersion ? `/${nextVersion}` : ""}`);
 }
 </script>
 

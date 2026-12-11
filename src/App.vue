@@ -1,17 +1,17 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, onUnmounted, reactive, ref, watch } from "vue";
+import { computed, nextTick, reactive, watch } from "vue";
 import ChangesView from "./ChangesView.vue";
-import { addedLabel, currentItems, firstAdded, products, repository, sections, type Item } from "./data";
+import { addedLabel, currentItems, firstAdded, products, repository, sections, type Item, type Product } from "./data";
 import FilterTabs from "./FilterTabs.vue";
+import { param, path } from "./route";
 import { strings } from "./strings";
 import TrackerSection from "./TrackerSection.vue";
 
-let hash = ref(window.location.hash.slice(1));
-let route = computed(() => hash.value.split("/"));
+let route = computed(() => path.value.split("/"));
 let page = computed(() => (route.value[0] === "changes" ? "changes" : "tracker"));
-let query = ref("");
-let product = ref("");
-let groupBy = ref<"none" | "feature" | "category" | "version">("feature");
+let query = param<string>("q", "");
+let product = param("product", "", ["", ...products]);
+let groupBy = param("group", "feature", ["none", "feature", "category", "version"] as const);
 let groupings = { feature: (item: Item) => item.section, category: (item: Item) => item.category, version: addedLabel };
 let groups = computed(() => {
   let mode = groupBy.value;
@@ -38,7 +38,7 @@ let groups = computed(() => {
 let collapsed = reactive(new Set<string>());
 let allCollapsed = computed(() => groups.value.every((group) => collapsed.has(group.key)));
 let searched = computed(() => currentItems.filter((item) => item.name.toLowerCase().includes(query.value.trim().toLowerCase())));
-let matches = computed(() => searched.value.filter((item) => !product.value || item.sources.includes(product.value as never)));
+let matches = computed(() => searched.value.filter((item) => !product.value || item.sources.includes(product.value as Product)));
 let tabs = computed(() => [
   { value: "", label: strings.tracker.all, count: searched.value.length },
   ...products.map((value) => ({ value, label: strings.products[value], count: searched.value.filter((item) => item.sources.includes(value)).length })),
@@ -58,15 +58,8 @@ function focusContent() {
   document.getElementById("content")?.focus();
 }
 
-function syncHash() {
-  hash.value = window.location.hash.slice(1);
-}
-
-onMounted(() => window.addEventListener("hashchange", syncHash));
-onUnmounted(() => window.removeEventListener("hashchange", syncHash));
-
 watch(
-  hash,
+  path,
   async (id) => {
     await nextTick();
     document.getElementById(id)?.scrollIntoView();
