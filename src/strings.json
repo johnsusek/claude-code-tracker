@@ -26,9 +26,11 @@
     "all": "All",
     "noMatches": "No matches.",
     "addedBefore": "{version} or earlier",
-    "grouped": "Grouped",
     "groupBy": "Group by",
+    "collapseAll": "Collapse All",
+    "expandAll": "Expand All",
     "groupings": {
+      "none": "None",
       "feature": "Feature",
       "category": "Category",
       "version": "Version added"

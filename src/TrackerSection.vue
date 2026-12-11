@@ -6,7 +6,8 @@ import { strings } from "./strings";
 import { useTable } from "./useTable";
 
 /** `grouping` names the column every row shares because the page is grouped by it, which the table leaves out. */
-let props = defineProps<{ section?: string; items: Item[]; grouping?: string }>();
+let props = defineProps<{ section?: string; items: Item[]; grouping?: string; collapsed?: boolean }>();
+let emit = defineEmits<{ toggle: [] }>();
 let slug = props.section?.toLowerCase().replace(/[^a-z0-9]+/g, "-") ?? "all";
 let rows = computed(() => props.items);
 let table = useTable(rows, {
@@ -35,8 +36,10 @@ function categoryHelp(category: string) {
     :aria-labelledby="section ? `${slug}-heading` : undefined"
     :aria-label="section ? undefined : strings.tracker.title"
   >
-    <h2 v-if="section" :id="`${slug}-heading`" class="section-title">{{ section }}</h2>
-    <div class="panel table-scroll">
+    <h2 v-if="section" :id="`${slug}-heading`" class="section-title">
+      <button class="disclosure" type="button" :aria-expanded="!collapsed" :aria-controls="`${slug}-table`" @click="emit('toggle')">{{ section }}</button>
+    </h2>
+    <div v-show="!collapsed" :id="`${slug}-table`" class="panel table-scroll">
       <table class="inventory-table">
         <thead>
           <tr>

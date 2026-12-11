@@ -161,6 +161,35 @@ time,
   font-size: clamp(20px, 2.6vw, 26px);
   letter-spacing: -0.03em;
 }
+.disclosure {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+}
+.disclosure::before {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-top: -4px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: rotate(45deg);
+  transition: transform 0.15s;
+}
+.disclosure[aria-expanded="false"]::before {
+  margin-top: 0;
+  transform: rotate(-45deg);
+}
+.disclosure:hover {
+  color: var(--accent);
+}
 .subtle {
   color: var(--muted);
 }
@@ -190,19 +219,6 @@ time,
   color: var(--muted);
   font-size: 12px;
   font-weight: 650;
-}
-.filters .toggle {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 36px;
-  color: var(--ink);
-  font-size: 13px;
-  font-weight: 600;
-}
-.toggle input {
-  margin: 0;
-  accent-color: var(--accent);
 }
 .group-by select {
   width: auto;

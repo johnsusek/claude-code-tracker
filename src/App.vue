@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, onUnmounted, ref, watch } from "vue";
+import { computed, nextTick, onMounted, onUnmounted, reactive, ref, watch } from "vue";
 import ChangesView from "./ChangesView.vue";
 import { addedLabel, currentItems, firstAdded, latest, products, repository, sections, type Item } from "./data";
 import FilterTabs from "./FilterTabs.vue";
@@ -11,33 +11,48 @@ let route = computed(() => hash.value.split("/"));
 let page = computed(() => (route.value[0] === "changes" ? "changes" : "tracker"));
 let query = ref("");
 let product = ref("");
-let grouped = ref(true);
-let groupBy = ref<"feature" | "category" | "version">("feature");
+let groupBy = ref<"none" | "feature" | "category" | "version">("feature");
 let groupings = { feature: (item: Item) => item.section, category: (item: Item) => item.category, version: addedLabel };
 let groups = computed(() => {
+  let mode = groupBy.value;
+
+  if (mode === "none") return [];
+
   let found = new Map<string, Item[]>();
 
   for (let item of matches.value) {
-    let key = groupings[groupBy.value](item);
-    found.set(key, [...(found.get(key) ?? []), item]);
+    let title = groupings[mode](item);
+    found.set(title, [...(found.get(title) ?? []), item]);
   }
 
-  if (groupBy.value === "feature") return sections.filter((section) => found.has(section)).map((section) => ({ title: section, items: found.get(section)! }));
+  let entries = [...found].map(([title, items]) => ({ key: `${mode}/${title}`, title, items }));
 
-  let entries = [...found].map(([title, items]) => ({ title, items }));
+  if (mode === "feature") return sections.flatMap((section) => entries.filter((entry) => entry.title === section));
 
-  if (groupBy.value === "category") return entries.sort((left, right) => left.title.localeCompare(right.title));
+  if (mode === "category") return entries.sort((left, right) => left.title.localeCompare(right.title));
 
   return entries.sort(
     (left, right) => firstAdded(right.items[0]).released.localeCompare(firstAdded(left.items[0]).released) || right.title.localeCompare(left.title, undefined, { numeric: true }),
   );
 });
+let collapsed = reactive(new Set<string>());
+let allCollapsed = computed(() => groups.value.every((group) => collapsed.has(group.key)));
 let searched = computed(() => currentItems.filter((item) => item.name.toLowerCase().includes(query.value.trim().toLowerCase())));
 let matches = computed(() => searched.value.filter((item) => !product.value || item.sources.includes(product.value as never)));
 let tabs = computed(() => [
   { value: "", label: strings.tracker.all, count: searched.value.length },
   ...products.map((value) => ({ value, label: strings.products[value], count: searched.value.filter((item) => item.sources.includes(value)).length })),
 ]);
+
+function toggle(key: string) {
+  if (!collapsed.delete(key)) collapsed.add(key);
+}
+
+function toggleAll() {
+  if (allCollapsed.value) return collapsed.clear();
+
+  for (let group of groups.value) collapsed.add(group.key);
+}
 
 function focusContent() {
   document.getElementById("content")?.focus();
@@ -79,20 +94,27 @@ watch(
       <h1 class="visually-hidden">{{ strings.tracker.title }}</h1>
       <div class="filters">
         <label class="search-field">{{ strings.tracker.search }}<input v-model="query" type="search" /></label>
-        <label class="toggle"><input v-model="grouped" type="checkbox" />{{ strings.tracker.grouped }}</label>
         <label class="group-by">
           <span>{{ strings.tracker.groupBy }}</span>
-          <select v-model="groupBy" :disabled="!grouped">
+          <select v-model="groupBy">
             <option v-for="(label, value) in strings.tracker.groupings" :key="value" :value="value">{{ label }}</option>
           </select>
         </label>
+        <button v-if="groups.length" class="filter-tab" type="button" @click="toggleAll">{{ allCollapsed ? strings.tracker.expandAll : strings.tracker.collapseAll }}</button>
         <FilterTabs v-model="product" :label="strings.tracker.product" :tabs="tabs" />
       </div>
       <p v-if="!matches.length" class="panel empty">{{ strings.tracker.noMatches }}</p>
-      <template v-if="grouped">
-        <TrackerSection v-for="group in groups" :key="`${groupBy}/${group.title}`" :section="group.title" :items="group.items" :grouping="groupBy" />
-      </template>
-      <TrackerSection v-else :items="matches" />
+      <TrackerSection v-if="groupBy === 'none'" :items="matches" />
+      <TrackerSection
+        v-for="group in groups"
+        v-else
+        :key="group.key"
+        :section="group.title"
+        :items="group.items"
+        :grouping="groupBy"
+        :collapsed="collapsed.has(group.key)"
+        @toggle="toggle(group.key)"
+      />
     </template>
 
     <footer class="site-footer">
