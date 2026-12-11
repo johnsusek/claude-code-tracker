@@ -30,14 +30,8 @@ export interface Release {
   removed: string[];
 }
 
-interface Version {
-  version: string;
-  released: string;
-}
-
 export let products: Product[] = ["cli", "desktop", "sdk"];
 export let repository = "https://github.com/johnsusek/claude-code-tracker";
-export let latest: Record<Product, Version>;
 export let sections: string[] = [];
 export let items: Item[] = [];
 export let currentItems: Item[] = [];
@@ -46,7 +40,6 @@ export let releases: Record<Product, Release[]>;
 
 export async function load() {
   let [itemsFile, releasesFile] = await Promise.all(["./items.json", "./releases.json"].map(async (url) => (await fetch(url)).json()));
-  latest = itemsFile.latest;
   sections = itemsFile.sections;
   items = itemsFile.items;
   currentItems = items.filter((item) => item.sources.length);

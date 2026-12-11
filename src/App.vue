@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, reactive, ref, watch } from "vue";
 import ChangesView from "./ChangesView.vue";
-import { addedLabel, currentItems, firstAdded, latest, products, repository, sections, type Item } from "./data";
+import { addedLabel, currentItems, firstAdded, products, repository, sections, type Item } from "./data";
 import FilterTabs from "./FilterTabs.vue";
-import { format, strings } from "./strings";
+import { strings } from "./strings";
 import TrackerSection from "./TrackerSection.vue";
 
 let hash = ref(window.location.hash.slice(1));
@@ -118,7 +118,9 @@ watch(
     </template>
 
     <footer class="site-footer">
-      <p>{{ format(strings.footer.latest, { cli: latest.cli.version, desktop: latest.desktop.version, sdk: latest.sdk.version }) }}</p>
+      <p>
+        {{ strings.site.name }} {{ strings.footer.by }} <a href="https://github.com/johnsusek">{{ strings.footer.author }}</a>
+      </p>
       <nav class="download-links" :aria-label="strings.footer.downloads">
         <a href="./items.json">{{ strings.footer.items }}</a>
         <a href="./releases.json">{{ strings.footer.releases }}</a>

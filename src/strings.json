@@ -62,7 +62,8 @@
     "countOne": "1 change"
   },
   "footer": {
-    "latest": "Latest scan: CLI {cli}, Desktop {desktop}, SDK {sdk}",
+    "by": "by",
+    "author": "John Susek",
     "downloads": "Downloads",
     "items": "items.json",
     "releases": "releases.json",
