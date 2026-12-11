@@ -1,9 +1,11 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.svg">
-  <img src="assets/icon-light.svg" width="96" height="96" alt="">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.svg">
+    <img src="assets/icon-light.svg" width="96" height="96" alt="">
+  </picture>
+</p>
 
-# Claude Code Tracker
+<h1 align="center">Claude Code Tracker</h1>
 
 A list of every tool, control request, transcript record, hook event and XML tag in the Claude Code CLI, desktop app and Agent SDK, with the version that added each one. It is not affiliated with Anthropic.
 
