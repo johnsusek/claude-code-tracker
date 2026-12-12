@@ -133,7 +133,9 @@
  "control:get_sp": {
   "artifact": true
  },
- "control:get_spend_tags": {},
+ "control:get_spend_tags": {
+  "direction": "toCLI"
+ },
  "control:get_status": {
   "direction": "toCLI"
  },
@@ -289,7 +291,9 @@
  "control:set_sp": {
   "artifact": true
  },
- "control:set_spend_tags": {},
+ "control:set_spend_tags": {
+  "direction": "toCLI"
+ },
  "control:side_question": {
   "direction": "toCLI"
  },
@@ -677,6 +681,7 @@
  "tag:current_skill_md": {
   "artifact": true
  },
+ "tag:current_title": {},
  "tag:custom_instructions": {},
  "tag:dc-import": {},
  "tag:diagnostics": {},

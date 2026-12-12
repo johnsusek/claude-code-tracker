@@ -2316,6 +2316,10 @@
   {
    "version": "2.1.345",
    "released": "2026-12-10"
+  },
+  {
+   "version": "2.1.346",
+   "released": "2026-12-11"
   }
  ],
  "items": {
@@ -3578,6 +3582,12 @@
   "init:appendSystemPrompt": [
    [
     "0.2.117",
+    null
+   ]
+  ],
+  "init:askWhenAutoModeCannotCheck": [
+   [
+    "2.1.346",
     null
    ]
   ],
@@ -4955,6 +4965,12 @@
     null
    ]
   ],
+  "tag:current_title": [
+   [
+    "2.1.346",
+    null
+   ]
+  ],
   "tag:custom_instructions": [
    [
     "1.0.20",
@@ -5750,6 +5766,12 @@
   "tag:user_memory_snapshot": [
    [
     "2.1.324",
+    null
+   ]
+  ],
+  "tag:user_preferences": [
+   [
+    "2.1.346",
     null
    ]
   ],
