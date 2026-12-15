@@ -1448,6 +1448,10 @@
   {
    "version": "0.3.346",
    "released": "2026-12-11"
+  },
+  {
+   "version": "0.3.347",
+   "released": "2026-12-14"
   }
  ],
  "items": {
@@ -2752,7 +2756,7 @@
   "tool:SendFeedback": [
    [
     "0.3.212",
-    null
+    "0.3.346"
    ]
   ],
   "tool:ShowOnboardingRolePicker": [

@@ -2320,6 +2320,10 @@
   {
    "version": "2.1.346",
    "released": "2026-12-11"
+  },
+  {
+   "version": "2.1.347",
+   "released": "2026-12-14"
   }
  ],
  "items": {
@@ -2380,7 +2384,7 @@
   "attachment:date_change": [
    [
     "1.0.38",
-    null
+    "2.1.346"
    ]
   ],
   "attachment:deferred_tools_delta": [
@@ -2510,7 +2514,7 @@
   "attachment:read_truncation_notice": [
    [
     "2.1.205",
-    null
+    "2.1.346"
    ]
   ],
   "attachment:remote_session_change": [
@@ -2550,7 +2554,7 @@
   "attachment:skill_listing": [
    [
     "2.1.23",
-    null
+    "2.1.346"
    ]
   ],
   "attachment:task_reminder": [
@@ -2693,6 +2697,12 @@
     null
    ]
   ],
+  "control:end_task_message": [
+   [
+    "2.1.347",
+    null
+   ]
+  ],
   "control:export_conversation": [
    [
     "2.1.280",
@@ -2732,7 +2742,7 @@
   "control:get_cloud_session": [
    [
     "2.1.307",
-    null
+    "2.1.346"
    ]
   ],
   "control:get_cloud_session_transcript": [
@@ -2969,6 +2979,12 @@
     null
    ]
   ],
+  "control:read_at_park_end": [
+   [
+    "2.1.347",
+    null
+   ]
+  ],
   "control:read_file": [
    [
     "1.0.111",
@@ -3108,6 +3124,12 @@
   "control:set_has_subscribers": [
    [
     "2.1.319",
+    null
+   ]
+  ],
+  "control:set_hook_idle": [
+   [
+    "2.1.347",
     null
    ]
   ],
@@ -4493,6 +4515,12 @@
     null
    ]
   ],
+  "system:plugin_function_hooks_http_stream": [
+   [
+    "2.1.347",
+    null
+   ]
+  ],
   "system:plugin_install": [
    [
     "2.0.12",
@@ -4505,9 +4533,21 @@
     null
    ]
   ],
+  "system:read_ask": [
+   [
+    "2.1.347",
+    null
+   ]
+  ],
   "system:read_divider": [
    [
     "2.1.119",
+    null
+   ]
+  ],
+  "system:read_statemcp_app_view_id": [
+   [
+    "2.1.347",
     null
    ]
   ],
@@ -4780,6 +4820,12 @@
   "tag:artifact-view-context": [
    [
     "2.1.327",
+    null
+   ]
+  ],
+  "tag:aside_instructions": [
+   [
+    "2.1.347",
     null
    ]
   ],
@@ -5127,6 +5173,12 @@
     null
    ]
   ],
+  "tag:github_issue": [
+   [
+    "2.1.347",
+    null
+   ]
+  ],
   "tag:guidance-loaded": [
    [
     "2.1.218",
@@ -5389,6 +5441,10 @@
    [
     "2.1.339",
     "2.1.339"
+   ],
+   [
+    "2.1.347",
+    null
    ]
   ],
   "tag:reason": [
@@ -5492,6 +5548,12 @@
   "tag:scheduled-task": [
    [
     "2.1.116",
+    null
+   ]
+  ],
+  "tag:search_tree": [
+   [
+    "2.1.347",
     null
    ]
   ],
@@ -6267,6 +6329,10 @@
    [
     "2.1.196",
     "2.1.341"
+   ],
+   [
+    "2.1.347",
+    null
    ]
   ],
   "tool:ScheduleWakeup": [

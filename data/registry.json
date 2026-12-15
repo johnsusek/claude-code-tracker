@@ -82,6 +82,7 @@
  "control:end_tags": {
   "artifact": true
  },
+ "control:end_task_message": {},
  "control:export_conversation": {
   "direction": "toCLI"
  },
@@ -210,6 +211,7 @@
  "control:prompt_draft_activity": {
   "direction": "toCLI"
  },
+ "control:read_at_park_end": {},
  "control:read_file": {
   "direction": "toCLI"
  },
@@ -263,6 +265,7 @@
   "direction": "toCLI"
  },
  "control:set_has_subscribers": {},
+ "control:set_hook_idle": {},
  "control:set_host_prompt_open": {
   "direction": "toCLI"
  },
@@ -582,9 +585,12 @@
  "system:permission_check_status": {},
  "system:permission_denied": {},
  "system:permission_retry": {},
+ "system:plugin_function_hooks_http_stream": {},
  "system:plugin_install": {},
  "system:post_turn_summary": {},
+ "system:read_ask": {},
  "system:read_divider": {},
+ "system:read_statemcp_app_view_id": {},
  "system:scheduled_task_fire": {},
  "system:session_metadata": {},
  "system:session_state_changed": {},
