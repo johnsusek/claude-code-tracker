@@ -20,6 +20,10 @@
   {
    "version": "19.9903.1",
    "released": "2026-12-12"
+  },
+  {
+   "version": "19.28495.1",
+   "released": "2026-12-16"
   }
  ],
  "items": {
@@ -224,7 +228,7 @@
   "init:trigger": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "init:webSearchIsolationExemptMcpServers": [
@@ -497,6 +501,12 @@
     null
    ]
   ],
+  "tag:current_title": [
+   [
+    "19.28495.1",
+    null
+   ]
+  ],
   "tag:custom_instructions": [
    [
     "18.19841.1",
@@ -650,6 +660,12 @@
   "tag:launch-selected-element": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:linked_slack_message": [
+   [
+    "19.28495.1",
     null
    ]
   ],
@@ -860,7 +876,7 @@
   "tag:repl-output": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tag:request_evaluation_checklist": [
@@ -911,9 +927,27 @@
     null
    ]
   ],
+  "tag:saving_skills": [
+   [
+    "19.28495.1",
+    null
+   ]
+  ],
   "tag:sc-helmet": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:sc-raw-col": [
+   [
+    "19.28495.1",
+    null
+   ]
+  ],
+  "tag:sc-raw-colgroup": [
+   [
+    "19.28495.1",
     null
    ]
   ],
@@ -1022,13 +1056,13 @@
   "tag:survey_results": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tag:survey_results_edit": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tag:sync_sources": [
@@ -1148,7 +1182,7 @@
   "tag:turn_so_far": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tag:untrusted_submission": [
@@ -2438,13 +2472,13 @@
   "tool:mcp__cowork__db_get": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__db_list": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__db_write": [
@@ -2462,7 +2496,7 @@
   "tool:mcp__cowork__describe_type": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__import_files": [
@@ -2486,31 +2520,31 @@
   "tool:mcp__cowork__list_assets": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__list_design_systems": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__list_files": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__list_typed_artifacts": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__list_types": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__mark_task_complete": [
@@ -2552,19 +2586,19 @@
   "tool:mcp__cowork__read_asset": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__read_comments": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__read_file": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__read_widget_context": [
@@ -2576,7 +2610,7 @@
   "tool:mcp__cowork__reply_comment": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__request_cowork_directory": [
@@ -2588,7 +2622,7 @@
   "tool:mcp__cowork__resolve_comment": [
    [
     "18.19841.1",
-    null
+    "19.9903.1"
    ]
   ],
   "tool:mcp__cowork__save_skill": [

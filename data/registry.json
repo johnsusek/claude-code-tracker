@@ -731,6 +731,7 @@
   "artifact": true
  },
  "tag:launch-selected-element": {},
+ "tag:linked_slack_message": {},
  "tag:local-command-caveat": {},
  "tag:local-command-std": {
   "artifact": true
@@ -792,7 +793,10 @@
  "tag:routine_summary": {},
  "tag:run-summary": {},
  "tag:sandbox_violations": {},
+ "tag:saving_skills": {},
  "tag:sc-helmet": {},
+ "tag:sc-raw-col": {},
+ "tag:sc-raw-colgroup": {},
  "tag:scheduled-task": {},
  "tag:scratch_directory_path": {},
  "tag:search_tree": {},
