@@ -1456,12 +1456,22 @@
   {
    "version": "0.3.348",
    "released": "2026-12-15"
+  },
+  {
+   "version": "0.3.349",
+   "released": "2026-12-16"
   }
  ],
  "items": {
   "control:apply_flag_settings": [
    [
     "0.2.50",
+    null
+   ]
+  ],
+  "control:ask_remote_control": [
+   [
+    "0.3.349",
     null
    ]
   ],
@@ -1808,6 +1818,12 @@
   "control:rename_session": [
    [
     "0.2.110",
+    null
+   ]
+  ],
+  "control:report_under_notice": [
+   [
+    "0.3.349",
     null
    ]
   ],

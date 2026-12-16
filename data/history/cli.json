@@ -2328,6 +2328,10 @@
   {
    "version": "2.1.348",
    "released": "2026-12-15"
+  },
+  {
+   "version": "2.1.349",
+   "released": "2026-12-16"
   }
  ],
  "items": {
@@ -2905,6 +2909,12 @@
     null
    ]
   ],
+  "control:log_unknown": [
+   [
+    "2.1.349",
+    null
+   ]
+  ],
   "control:mcp_authenticate": [
    [
     "2.1.51",
@@ -3198,6 +3208,12 @@
   "control:set_spend_tags": [
    [
     "2.1.336",
+    null
+   ]
+  ],
+  "control:set_task_model": [
+   [
+    "2.1.349",
     null
    ]
   ],
@@ -5636,6 +5652,12 @@
   "tag:system-reminder": [
    [
     "0.2.106",
+    null
+   ]
+  ],
+  "tag:taken_title": [
+   [
+    "2.1.349",
     null
    ]
   ],

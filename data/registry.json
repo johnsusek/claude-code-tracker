@@ -44,6 +44,9 @@
  "control:apply_flag_settings": {
   "direction": "toCLI"
  },
+ "control:ask_remote_control": {
+  "direction": "toCLI"
+ },
  "control:background_tasks": {
   "direction": "toCLI"
  },
@@ -174,6 +177,7 @@
   "direction": "toCLI"
  },
  "control:log_host_events": {},
+ "control:log_unknown": {},
  "control:mcp_authenticate": {
   "direction": "toCLI"
  },
@@ -243,6 +247,9 @@
  "control:rename_session": {
   "direction": "toCLI"
  },
+ "control:report_under_notice": {
+  "direction": "toCLI"
+ },
  "control:request_user_dialog": {
   "direction": "toHost"
  },
@@ -297,6 +304,7 @@
  "control:set_spend_tags": {
   "direction": "toCLI"
  },
+ "control:set_task_model": {},
  "control:side_question": {
   "direction": "toCLI"
  },
@@ -824,6 +832,7 @@
  "tag:sync_sources": {},
  "tag:system-note": {},
  "tag:system-reminder": {},
+ "tag:taken_title": {},
  "tag:task-id": {},
  "tag:task-notification": {},
  "tag:task-type": {},
