@@ -2332,6 +2332,10 @@
   {
    "version": "2.1.349",
    "released": "2026-12-16"
+  },
+  {
+   "version": "2.1.351",
+   "released": "2026-12-16"
   }
  ],
  "items": {
@@ -2614,6 +2618,12 @@
   "control:apply_flag_settings": [
    [
     "2.1.50",
+    null
+   ]
+  ],
+  "control:ask_remote_control": [
+   [
+    "2.1.351",
     null
    ]
   ],
@@ -3090,6 +3100,12 @@
    ],
    [
     "2.1.110",
+    null
+   ]
+  ],
+  "control:report_under_notice": [
+   [
+    "2.1.351",
     null
    ]
   ],
