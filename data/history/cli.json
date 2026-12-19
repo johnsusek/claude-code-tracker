@@ -2336,6 +2336,10 @@
   {
    "version": "2.1.351",
    "released": "2026-12-16"
+  },
+  {
+   "version": "2.1.353",
+   "released": "2026-12-18"
   }
  ],
  "items": {
@@ -2527,6 +2531,10 @@
    [
     "2.1.205",
     "2.1.346"
+   ],
+   [
+    "2.1.353",
+    null
    ]
   ],
   "attachment:remote_session_change": [
@@ -4780,7 +4788,7 @@
   "system:worker_shutting_down": [
    [
     "2.1.178",
-    null
+    "2.1.351"
    ]
   ],
   "tag:agent-message": [
@@ -4844,6 +4852,12 @@
   "tag:artifact-file-content": [
    [
     "2.1.260",
+    null
+   ]
+  ],
+  "tag:artifact-start-context": [
+   [
+    "2.1.353",
     null
    ]
   ],
@@ -5445,6 +5459,12 @@
     null
    ]
   ],
+  "tag:pr-attribution": [
+   [
+    "2.1.353",
+    null
+   ]
+  ],
   "tag:pr_analysis": [
    [
     "0.2.9",
@@ -5480,6 +5500,12 @@
    ],
    [
     "2.1.347",
+    null
+   ]
+  ],
+  "tag:project_instructions": [
+   [
+    "2.1.353",
     null
    ]
   ],

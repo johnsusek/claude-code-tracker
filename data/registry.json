@@ -773,6 +773,7 @@
  "tag:persisted-output": {},
  "tag:piped_input": {},
  "tag:post-tool-use-hook": {},
+ "tag:pr-attribution": {},
  "tag:pr-created": {},
  "tag:pr_analysis": {},
  "tag:preview-annotation-context": {},
