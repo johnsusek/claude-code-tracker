@@ -8,10 +8,11 @@ import shutil
 import subprocess
 import tarfile
 import tempfile
+import zipfile
 from pathlib import Path
 
 CACHE = Path.home() / "Library/Caches/ClaudeCodeTracker"
-DESKTOP_URL = "https://api.anthropic.com/api/desktop/darwin/universal/dmg/latest/redirect"
+DESKTOP_URL = "https://api.anthropic.com/api/desktop/darwin/universal/zip/latest/redirect"
 CLI_URL = "https://downloads.claude.ai/claude-code-releases"
 REGISTRY = "https://registry.npmjs.org"
 PACKAGES = {"cli": "@anthropic-ai/claude-code", "sdk": "@anthropic-ai/claude-agent-sdk", "native": "@anthropic-ai/claude-code-darwin-arm64"}
@@ -71,7 +72,7 @@ def releases(package):
 
 def desktop_release():
   location = curl("-o", "/dev/null", "-w", "%{redirect_url}", DESKTOP_URL).strip()
-  found = re.fullmatch(r"https://downloads\.claude\.ai/releases/darwin/universal/(\d+(?:\.\d+)+)/Claude-[0-9a-f]+\.dmg", location)
+  found = re.fullmatch(r"https://downloads\.claude\.ai/releases/darwin/universal/(\d+(?:\.\d+)+)/Claude-[0-9a-f]+\.zip", location)
 
   if not found:
     raise SystemExit(f"unexpected desktop redirect: {location!r}")
@@ -80,23 +81,17 @@ def desktop_release():
 
 
 def desktop(version, location):
-  """Returns the folder holding this desktop release's asar archives."""
+  """Returns the folder holding this desktop release's asar archives, taken from the release's zip."""
   def fill(staging):
-    image = staging / "Claude.dmg"
-    mount = Path(tempfile.mkdtemp(prefix="claude-dmg-"))
-    download(location, image)
-    subprocess.run(["hdiutil", "attach", "-nobrowse", "-readonly", "-noautoopen", "-mountpoint", str(mount), str(image)], check=True, capture_output=True)
+    archive = staging / "Claude.zip"
+    download(location, archive)
 
-    try:
-      resources = mount / "Claude.app/Contents/Resources"
-
+    with zipfile.ZipFile(archive) as bundle:
       for name in ASARS:
-        shutil.copyfile(resources / name, staging / name)
-    finally:
-      subprocess.run(["hdiutil", "detach", str(mount)], check=True, capture_output=True)
-      mount.rmdir()
+        with bundle.open(f"Claude.app/Contents/Resources/{name}") as source, (staging / name).open("wb") as target:
+          shutil.copyfileobj(source, target)
 
-    image.unlink()
+    archive.unlink()
 
   return replace_versions("desktop", version, fill)
 

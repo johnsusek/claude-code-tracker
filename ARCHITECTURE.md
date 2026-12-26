@@ -8,7 +8,7 @@
 
 ## Scanning
 
-`scanner/fetch.py` downloads releases and never runs them. The desktop app comes from the macOS disk image, the newest CLI from `downloads.claude.ai`, older CLIs and every SDK release from npm. Each download is checked against its published checksum.
+`scanner/fetch.py` downloads releases and never runs them. The desktop app comes from the release zip, the newest CLI from `downloads.claude.ai`, older CLIs and every SDK release from npm. Each download is checked against its published checksum.
 
 `scanner/bundles.py` reads each product as text:
 
