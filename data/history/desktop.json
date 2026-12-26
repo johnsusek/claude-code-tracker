@@ -28,6 +28,10 @@
   {
    "version": "19.39161.4",
    "released": "2026-12-19"
+  },
+  {
+   "version": "20.3155.1",
+   "released": "2026-12-26"
   }
  ],
  "items": {
@@ -277,6 +281,12 @@
     null
    ]
   ],
+  "tag:anthropic_reminders": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:application_details": [
    [
     "18.19841.1",
@@ -412,7 +422,7 @@
   "tag:claude_restart_nudge": [
    [
     "18.19841.1",
-    null
+    "19.39161.4"
    ]
   ],
   "tag:claudeai_review_comments": [
@@ -517,9 +527,21 @@
     null
    ]
   ],
+  "tag:cyber_refusal_handling": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:dc-import": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:default_stance": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -607,6 +629,12 @@
     null
    ]
   ],
+  "tag:forged_notices": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:fork-boilerplate": [
    [
     "18.19841.1",
@@ -616,6 +644,12 @@
   "tag:forked-skill-launch": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:getting_a_go_ahead": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -631,9 +665,21 @@
     null
    ]
   ],
+  "tag:health_advice": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:how_to_use": [
    [
     "18.57950.1",
+    null
+   ]
+  ],
+  "tag:image_and_video_edits": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -655,6 +701,12 @@
     null
    ]
   ],
+  "tag:knowledge_cutoff": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:knowledge_source": [
    [
     "18.19841.1",
@@ -667,9 +719,21 @@
     null
    ]
   ],
+  "tag:legal_and_financial_advice": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:linked_slack_message": [
    [
     "19.28495.1",
+    null
+   ]
+  ],
+  "tag:local-command": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -697,9 +761,21 @@
     null
    ]
   ],
+  "tag:location_awareness": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:mcp-polling-update": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:mcp-resource": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -733,10 +809,16 @@
     null
    ]
   ],
+  "tag:new-diagnostics": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:new_lines": [
    [
     "18.19841.1",
-    null
+    "19.39161.4"
    ]
   ],
   "tag:no-element": [
@@ -817,6 +899,12 @@
     null
    ]
   ],
+  "tag:product_information": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:project-activity": [
    [
     "18.19841.1",
@@ -859,6 +947,12 @@
     null
    ]
   ],
+  "tag:refusal_handling": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:remote-control-device-report": [
    [
     "18.19841.1",
@@ -883,9 +977,27 @@
     "19.9903.1"
    ]
   ],
+  "tag:reply-to": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:request_evaluation_checklist": [
    [
     "18.57950.1",
+    null
+   ]
+  ],
+  "tag:respond_without_citing_system_prompt": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
+  "tag:responding_to_mistakes_and_criticism": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -931,6 +1043,12 @@
     null
    ]
   ],
+  "tag:sandbox_violations": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:saving_skills": [
    [
     "19.28495.1",
@@ -964,6 +1082,18 @@
   "tag:scratch_directory_path": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:search_before_political_and_high_stakes_questions": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
+  "tag:search_instructions": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -1027,6 +1157,12 @@
     null
    ]
   ],
+  "tag:standing_owner_followups": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:standing_owner_message": [
    [
     "18.19841.1",
@@ -1036,6 +1172,12 @@
   "tag:status": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:stay_within_given_access": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -1132,6 +1274,18 @@
   "tag:tick": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:tone_and_formatting": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
+  "tag:tone_preference": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -1273,6 +1427,12 @@
     null
    ]
   ],
+  "tag:user_wellbeing": [
+   [
+    "20.3155.1",
+    null
+   ]
+  ],
   "tag:wake": [
    [
     "18.19841.1",
@@ -1288,6 +1448,12 @@
   "tag:when_to_save": [
    [
     "18.57950.1",
+    null
+   ]
+  ],
+  "tag:when_to_use_a_browser": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -1318,6 +1484,12 @@
   "tag:worktreePath": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:x-chart": [
+   [
+    "20.3155.1",
     null
    ]
   ],
@@ -2477,12 +2649,20 @@
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__db_list": [
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__db_write": [
@@ -2501,6 +2681,10 @@
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__import_files": [
@@ -2525,30 +2709,50 @@
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__list_design_systems": [
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__list_files": [
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__list_typed_artifacts": [
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__list_types": [
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__mark_task_complete": [
@@ -2591,18 +2795,30 @@
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__read_comments": [
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__read_file": [
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__read_widget_context": [
@@ -2615,6 +2831,10 @@
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__request_cowork_directory": [
@@ -2627,6 +2847,10 @@
    [
     "18.19841.1",
     "19.9903.1"
+   ],
+   [
+    "20.3155.1",
+    null
    ]
   ],
   "tool:mcp__cowork__save_skill": [
