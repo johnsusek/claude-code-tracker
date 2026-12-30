@@ -631,6 +631,7 @@
  "system:upgrade_relay_marker": {},
  "system:vcs_state_changed": {},
  "system:worker_shutting_down": {},
+ "tag:CRITICAL_COPYRIGHT_COMPLIANCE": {},
  "tag:agent-message": {},
  "tag:agent_count": {},
  "tag:agents_done": {},
@@ -644,6 +645,7 @@
   "artifact": true
  },
  "tag:antArtifact": {},
+ "tag:antThinking": {},
  "tag:anthropic_reminders": {},
  "tag:application_details": {},
  "tag:artifact-content-authored-by-others": {},
@@ -662,6 +664,7 @@
   "artifact": true
  },
  "tag:browser_surfaces": {},
+ "tag:card-draft-edit": {},
  "tag:cc-memory": {},
  "tag:cc_automode": {},
  "tag:cc_automode_permissions": {},
@@ -706,6 +709,7 @@
  "tag:earlier_comments": {
   "artifact": true
  },
+ "tag:earlier_conversation": {},
  "tag:earlier_message": {},
  "tag:element_description": {},
  "tag:element_selector": {},
@@ -729,6 +733,7 @@
  "tag:github-webhook-activity": {},
  "tag:github_issue": {},
  "tag:guidance-loaded": {},
+ "tag:harmful_content_safety": {},
  "tag:health_advice": {},
  "tag:how_to_use": {
   "artifact": true
@@ -738,6 +743,7 @@
  "tag:ide_selection": {},
  "tag:image_and_video_edits": {},
  "tag:inPlace": {},
+ "tag:incognito_chat": {},
  "tag:installed-apps": {},
  "tag:interrupted-output": {},
  "tag:invoke_with": {},
@@ -762,6 +768,7 @@
  "tag:mcp-resource-update": {},
  "tag:mcp-server-note": {},
  "tag:medical_guidance": {},
+ "tag:memory_application": {},
  "tag:memory_listing": {},
  "tag:memory_listing_additions": {},
  "tag:memory_updates": {},
@@ -787,11 +794,14 @@
  "tag:pr-attribution": {},
  "tag:pr-created": {},
  "tag:pr_analysis": {},
+ "tag:preferences_info": {},
  "tag:preview-annotation-context": {},
  "tag:previous-body": {},
  "tag:previous-conversation": {},
+ "tag:privacy_requirements": {},
  "tag:product_information": {},
  "tag:project-activity": {},
+ "tag:project_files": {},
  "tag:project_folders": {},
  "tag:project_instructions": {},
  "tag:project_links": {},
@@ -859,6 +869,7 @@
  "tag:task_id": {},
  "tag:teammate-message": {},
  "tag:terminal-selection": {},
+ "tag:thinking_behavior": {},
  "tag:thread_activity": {},
  "tag:tick": {},
  "tag:tone_and_formatting": {},
@@ -903,6 +914,7 @@
  "tag:voice-call-talk": {},
  "tag:wake": {},
  "tag:watch-record-demonstration": {},
+ "tag:web_content_restrictions": {},
  "tag:webhook-payload": {},
  "tag:when_to_save": {
   "artifact": true

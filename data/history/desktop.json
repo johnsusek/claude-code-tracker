@@ -36,6 +36,10 @@
   {
    "version": "20.3155.2",
    "released": "2026-12-28"
+  },
+  {
+   "version": "20.10192.1",
+   "released": "2026-12-30"
   }
  ],
  "items": {
@@ -255,6 +259,12 @@
     null
    ]
   ],
+  "tag:CRITICAL_COPYRIGHT_COMPLIANCE": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
   "tag:agent-message": [
    [
     "18.19841.1",
@@ -282,6 +292,12 @@
   "tag:antArtifact": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:antThinking": [
+   [
+    "20.10192.1",
     null
    ]
   ],
@@ -378,6 +394,12 @@
   "tag:browser_surfaces": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:card-draft-edit": [
+   [
+    "20.10192.1",
     null
    ]
   ],
@@ -561,6 +583,12 @@
     null
    ]
   ],
+  "tag:earlier_conversation": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
   "tag:earlier_message": [
    [
     "18.19841.1",
@@ -669,6 +697,12 @@
     null
    ]
   ],
+  "tag:harmful_content_safety": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
   "tag:health_advice": [
    [
     "20.3155.1",
@@ -690,6 +724,12 @@
   "tag:inPlace": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:incognito_chat": [
+   [
+    "20.10192.1",
     null
    ]
   ],
@@ -795,6 +835,12 @@
     null
    ]
   ],
+  "tag:memory_application": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
   "tag:memory_listing": [
    [
     "18.19841.1",
@@ -891,6 +937,12 @@
     null
    ]
   ],
+  "tag:preferences_info": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
   "tag:preview-annotation-context": [
    [
     "18.19841.1",
@@ -903,6 +955,12 @@
     null
    ]
   ],
+  "tag:privacy_requirements": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
   "tag:product_information": [
    [
     "20.3155.1",
@@ -912,6 +970,12 @@
   "tag:project-activity": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:project_files": [
+   [
+    "20.10192.1",
     null
    ]
   ],
@@ -1149,6 +1213,12 @@
     null
    ]
   ],
+  "tag:skill-format": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
   "tag:slack-messages": [
    [
     "18.19841.1",
@@ -1266,6 +1336,12 @@
   "tag:terminal-selection": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:thinking_behavior": [
+   [
+    "20.10192.1",
     null
    ]
   ],
@@ -1413,6 +1489,12 @@
     null
    ]
   ],
+  "tag:user_memory_snapshot": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
   "tag:user_preferences": [
    [
     "18.19841.1",
@@ -1446,6 +1528,12 @@
   "tag:watch-record-demonstration": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:web_content_restrictions": [
+   [
+    "20.10192.1",
     null
    ]
   ],
@@ -2187,9 +2275,27 @@
     null
    ]
   ],
+  "tool:mcp__claude-artifacts__db_list": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
   "tool:mcp__claude-artifacts__delete_artifact": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-artifacts__list_files": [
+   [
+    "20.10192.1",
+    null
+   ]
+  ],
+  "tool:mcp__claude-artifacts__read_file": [
+   [
+    "20.10192.1",
     null
    ]
   ],
