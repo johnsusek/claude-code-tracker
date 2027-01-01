@@ -40,6 +40,10 @@
   {
    "version": "20.10192.1",
    "released": "2026-12-30"
+  },
+  {
+   "version": "20.12914.0",
+   "released": "2027-01-01"
   }
  ],
  "items": {
@@ -847,9 +851,21 @@
     null
    ]
   ],
+  "tag:mercury_instructions": [
+   [
+    "20.12914.0",
+    null
+   ]
+  ],
   "tag:mobile-simulator-selected-element": [
    [
     "18.19841.1",
+    null
+   ]
+  ],
+  "tag:network_configuration": [
+   [
+    "20.12914.0",
     null
    ]
   ],
@@ -1516,6 +1532,18 @@
   "tag:user_wellbeing": [
    [
     "20.3155.1",
+    null
+   ]
+  ],
+  "tag:users_choice": [
+   [
+    "20.12914.0",
+    null
+   ]
+  ],
+  "tag:users_message": [
+   [
+    "20.12914.0",
     null
    ]
   ],
@@ -2278,6 +2306,12 @@
   "tool:mcp__claude-artifacts__db_list": [
    [
     "20.10192.1",
+    "20.10192.1"
+   ]
+  ],
+  "tool:mcp__claude-artifacts__db_write": [
+   [
+    "20.12914.0",
     null
    ]
   ],
@@ -2290,13 +2324,19 @@
   "tool:mcp__claude-artifacts__list_files": [
    [
     "20.10192.1",
+    "20.10192.1"
+   ]
+  ],
+  "tool:mcp__claude-artifacts__publish_files": [
+   [
+    "20.12914.0",
     null
    ]
   ],
   "tool:mcp__claude-artifacts__read_file": [
    [
     "20.10192.1",
-    null
+    "20.10192.1"
    ]
   ],
   "tool:mcp__claude-code-remote__create_session": [
